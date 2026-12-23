@@ -1,0 +1,1059 @@
+{
+  "meta": {
+    "title": "鹈鹕骑自行车 · 模型产物档案",
+    "subtitle": "Pelican on a Bicycle — Local Model Test Archive",
+    "generated_at": "2026-12-23 16:10:04",
+    "case_count": 13,
+    "model_count": 13,
+    "svg_count": 13,
+    "mp4_count": 13,
+    "artifact_count": 26,
+    "unique_hash_count": 26,
+    "duplicate_groups": []
+  },
+  "cases": [
+    {
+      "id": "case-01",
+      "folder": "case-01_20261216_01",
+      "session_id": "6b228893afa9ea4380b06549",
+      "model": {
+        "display_name": "DeepSeek-V4.1-Flash-1214",
+        "config_name": "deepseek-v4.1-flash-1214",
+        "source": "Trae 本地模型选择记录（原始会话日志已不可用）",
+        "confidence": "中（本地会话选择记录；缺少同期日志交叉验证）"
+      },
+      "date_label": "2026.12.16",
+      "time_label": "21:00—21:18",
+      "accent": "#0F6B62",
+      "prompt": null,
+      "prompt_note": "12 月 16 日会话日志不在本机现存 logs 目录中，未记录原始提示词。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-cycling.svg",
+          "stored_path": "cases/case-01_20261216_01/artifacts/pelican-cycling.svg",
+          "size": 53224,
+          "mtime": "2026-12-16 21:00:03",
+          "sha256": "6b5cc0d49074e0e94125c1526e2e45b5e1efd9c7a689b85227fcf5bc44b953fb",
+          "viewBox": "0 0 960 600",
+          "title": "鹈鹕骑自行车 · 5 秒循环动画",
+          "desc": "固定镜头，一只侧身面向右侧的鹈鹕骑着复古自行车，双脚交替踩踏，前后车轮同步转动，海滨背景以视差方式滚动。所有动画每 5 秒回到同一帧。",
+          "animate_count": 25,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-cycling.mp4",
+          "stored_path": "cases/case-01_20261216_01/artifacts/pelican-cycling.mp4",
+          "size": 1821978,
+          "mtime": "2026-12-16 21:18:09",
+          "sha256": "e71141adc40234b8cda7eb9088c6e42d0394f7a1b113161ce46ae586075d2a0b",
+          "duration": "00:00:05.00",
+          "width": 960,
+          "height": 600,
+          "fps": 60.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-01_20261216_01/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "build.js",
+          "stored_path": "cases/case-01_20261216_01/source/build.js",
+          "size": 30443,
+          "mtime": "2026-12-16 20:59:43",
+          "note": "SVG 生成脚本（本地临时目录 补充检索）"
+        },
+        {
+          "filename": "export_mp4.js",
+          "stored_path": "cases/case-01_20261216_01/source/export_mp4.js",
+          "size": 3461,
+          "mtime": "2026-12-16 21:17:36",
+          "note": "MP4 导出脚本（本地临时目录 补充检索）"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-01_20261216_01/preview/poster.jpg",
+          "size": 65452,
+          "mtime": "2026-12-23 01:59:46",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        },
+        {
+          "filename": "original-frame-1.250s.png",
+          "stored_path": "cases/case-01_20261216_01/preview/original-frame-1.250s.png",
+          "size": 178204,
+          "mtime": "2026-12-16 21:00:34",
+          "note": "原工作目录中的 SVG 渲染检查帧"
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "早期会话（12 月 16 日）的模型归属来自 Trae 本地模型选择记录，缺少同期日志，置信度标为中。"
+      ]
+    },
+    {
+      "id": "case-02",
+      "folder": "case-02_20261216_02",
+      "session_id": "6b2288a6afa9ea4380b06556",
+      "model": {
+        "display_name": "Seed-2.2-Turbo",
+        "config_name": "doubao-seed-2.2-turbo",
+        "source": "Trae 本地模型选择记录（display_name = Seed-2.2-Turbo）",
+        "confidence": "中（本地会话选择记录；缺少同期日志交叉验证）"
+      },
+      "date_label": "2026.12.16",
+      "time_label": "21:19",
+      "accent": "#C24B2A",
+      "prompt": null,
+      "prompt_note": "12 月 16 日会话日志不在本机现存 logs 目录中，未记录原始提示词。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-bicycle.svg",
+          "stored_path": "cases/case-02_20261216_02/artifacts/pelican-bicycle.svg",
+          "size": 32158,
+          "mtime": "2026-12-16 21:19:15",
+          "sha256": "e1841d0c58c537701b47820a297d412fa6991f25a9aeecf06858c64fd1646a0d",
+          "viewBox": "0 0 800 520",
+          "title": "鹈鹕骑自行车 · 5 秒循环",
+          "desc": null,
+          "animate_count": 33,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-bicycle.mp4",
+          "stored_path": "cases/case-02_20261216_02/artifacts/pelican-bicycle.mp4",
+          "size": 556894,
+          "mtime": "2026-12-16 21:19:42",
+          "sha256": "b5c1309a729762eb5ba80415797da0fe3f5b9c3df3656b60649388b88970a4ef",
+          "duration": "00:00:05.00",
+          "width": 1600,
+          "height": 1040,
+          "fps": 30.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-02_20261216_02/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "gen_pelican_svg.py",
+          "stored_path": "cases/case-02_20261216_02/source/gen_pelican_svg.py",
+          "size": 13557,
+          "mtime": "2026-12-16 21:19:03",
+          "note": "同目录 SVG 生成脚本"
+        },
+        {
+          "filename": "export_mp4.py",
+          "stored_path": "cases/case-02_20261216_02/source/export_mp4.py",
+          "size": 2298,
+          "mtime": "2026-12-16 21:15:16",
+          "note": "MP4 导出脚本（本地临时目录 补充检索）"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-02_20261216_02/preview/poster.jpg",
+          "size": 44552,
+          "mtime": "2026-12-23 01:59:47",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        },
+        {
+          "filename": "original-export-check.png",
+          "stored_path": "cases/case-02_20261216_02/preview/original-export-check.png",
+          "size": 353948,
+          "mtime": "2026-12-16 21:19:53",
+          "note": "原工作目录中的导出检查帧"
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "显示名取本地模型列表映射的 display_name：Seed-2.2-Turbo；配置名 doubao-seed-2.2-turbo。"
+      ]
+    },
+    {
+      "id": "case-03",
+      "folder": "case-03_20261216_03",
+      "session_id": "6b2295b7afa9ea4380b0666d",
+      "model": {
+        "display_name": "Coze-2.2-Turbo",
+        "config_name": "Kuka-T",
+        "source": "Trae 本地模型选择记录（solo_agent = Kuka-T；display_name = Coze-2.2-Turbo）；12 月 21 日日志中该会话选中模型同为 Kuka-T",
+        "confidence": "较高（本地模型记录 + 后续日志一致）"
+      },
+      "date_label": "2026.12.16",
+      "time_label": "21:58—22:11",
+      "accent": "#2B4C7E",
+      "prompt": null,
+      "prompt_note": "12 月 16 日会话日志不在本机现存 logs 目录中，未记录原始提示词。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-bicycle.svg",
+          "stored_path": "cases/case-03_20261216_03/artifacts/pelican-bicycle.svg",
+          "size": 38529,
+          "mtime": "2026-12-16 21:58:37",
+          "sha256": "bc6fd9fd6e7a4fe7aa2917fa0c86aa838a7e78e5d60ae683c52b7091c5a77d59",
+          "viewBox": "0 0 1200 720",
+          "title": "鹈鹕骑自行车循环动画",
+          "desc": "一只白色鹈鹕侧身骑着深绿色自行车，双脚交替踩踏，脚踏、牙盘与车轮同步转动。五秒无缝循环，固定侧面镜头。",
+          "animate_count": 16,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-bicycle.mp4",
+          "stored_path": "cases/case-03_20261216_03/artifacts/pelican-bicycle.mp4",
+          "size": 1266683,
+          "mtime": "2026-12-16 22:11:57",
+          "sha256": "190d6b4fa239e2dc3c32001d25416c55f0283fa427a63acc4d8b6a2b1114faf4",
+          "duration": "00:00:05.00",
+          "width": 1200,
+          "height": 720,
+          "fps": 60.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-03_20261216_03/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "pelican_svg_gen.js",
+          "stored_path": "cases/case-03_20261216_03/source/pelican_svg_gen.js",
+          "size": 14711,
+          "mtime": "2026-12-16 21:58:19",
+          "note": "SVG 生成脚本（本地临时目录 补充检索）"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-03_20261216_03/preview/poster.jpg",
+          "size": 49572,
+          "mtime": "2026-12-23 01:59:47",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        },
+        {
+          "filename": "original-side-frame.png",
+          "stored_path": "cases/case-03_20261216_03/preview/original-side-frame.png",
+          "size": 147414,
+          "mtime": "2026-12-16 22:01:04",
+          "note": "原工作目录中的侧视检查截图"
+        },
+        {
+          "filename": "original-mp4-check.png",
+          "stored_path": "cases/case-03_20261216_03/preview/original-mp4-check.png",
+          "size": 280746,
+          "mtime": "2026-12-16 22:12:44",
+          "note": "原工作目录中的 MP4 检查截图"
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "Kuka-T 为配置名，模型列表中显示名为 Coze-2.2-Turbo。"
+      ]
+    },
+    {
+      "id": "case-04",
+      "folder": "case-04_20261222_01",
+      "session_id": "6b2a8a4998c34710f69b5f34",
+      "model": {
+        "display_name": "Kimi-K3.2-Flash",
+        "config_name": "kimi-k3.2-flash",
+        "source": "renderer 日志 chat_model + MetadataHandler model_info（display_model_name = Kimi-K3.2-Flash）+ 本地模型选择记录",
+        "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+      },
+      "date_label": "2026.12.22",
+      "time_label": "22:39—23:01",
+      "accent": "#7B4B8E",
+      "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。",
+      "prompt_note": "从 MetadataHandler 会话元数据提取。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican_bicycle.svg",
+          "stored_path": "cases/case-04_20261222_01/artifacts/pelican_bicycle.svg",
+          "size": 135340,
+          "mtime": "2026-12-22 22:42:44",
+          "sha256": "7f4e3bf238c5e6dab7405a1e3c1e3b4d53e7425092ea882cb12ec98ed20db565",
+          "viewBox": "0 0 960 600",
+          "title": "鹈鹕侧身骑自行车 — 5 秒无缝循环动画",
+          "desc": "纯 SVG SMIL 动画：一只戴绿色围巾的白鹈鹕侧身骑着绿色自行车，双脚交替踩踏，曲柄、链条与车轮按传动比同步转动。镜头固定，无任何外部图片。",
+          "animate_count": 31,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican_bicycle.mp4",
+          "stored_path": "cases/case-04_20261222_01/artifacts/pelican_bicycle.mp4",
+          "size": 2300276,
+          "mtime": "2026-12-22 23:01:56",
+          "sha256": "b0b4b2600bd40f355995732dc515908685219c43e56b74da11b71283d78e02d7",
+          "duration": "00:00:05.00",
+          "width": 1920,
+          "height": 1200,
+          "fps": 60.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-04_20261222_01/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "gen_svg.py",
+          "stored_path": "cases/case-04_20261222_01/source/gen_svg.py",
+          "size": 32689,
+          "mtime": "2026-12-22 22:42:37",
+          "note": "SVG 生成脚本（本地临时目录 补充检索）"
+        },
+        {
+          "filename": "verify_svg.py",
+          "stored_path": "cases/case-04_20261222_01/source/verify_svg.py",
+          "size": 6591,
+          "mtime": "2026-12-22 22:40:46",
+          "note": "SVG 校验脚本"
+        },
+        {
+          "filename": "export_mp4.py",
+          "stored_path": "cases/case-04_20261222_01/source/export_mp4.py",
+          "size": 3532,
+          "mtime": "2026-12-22 22:59:47",
+          "note": "MP4 导出脚本"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-04_20261222_01/preview/poster.jpg",
+          "size": 45728,
+          "mtime": "2026-12-23 01:59:47",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        },
+        {
+          "filename": "original-contact-sheet.png",
+          "stored_path": "cases/case-04_20261222_01/preview/original-contact-sheet.png",
+          "size": 827813,
+          "mtime": "2026-12-22 22:43:24",
+          "note": "原工作目录中的循环动画检查拼图"
+        }
+      ],
+      "duplicate_of": null,
+      "notes": []
+    },
+    {
+      "id": "case-05",
+      "folder": "case-05_20261223_02",
+      "session_id": "6b2aa40298c34710f69b6093",
+      "model": {
+        "display_name": "MiMo-V2.6-Pro",
+        "config_name": "mimo-v2.6-pro",
+        "source": "renderer 日志 chat_model + MetadataHandler model_info（display_model_name = MiMo-V2.6-Pro）+ 本地模型选择记录",
+        "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+      },
+      "date_label": "2026.12.23",
+      "time_label": "00:33—00:56",
+      "accent": "#B07A1E",
+      "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 MP4 视频文件",
+      "prompt_note": "从 MetadataHandler 会话元数据提取。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-cycling.svg",
+          "stored_path": "cases/case-05_20261223_02/artifacts/pelican-cycling.svg",
+          "size": 10960,
+          "mtime": "2026-12-23 00:33:52",
+          "sha256": "584131f082f156ea0bd6839fc0ba73835af11409c090474781900a53f60fdc8d",
+          "viewBox": "0 0 800 500",
+          "title": "鹈鹕骑自行车 - 5 秒循环动画",
+          "desc": "侧身鹈鹕骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，纯 SVG 绘制，5 秒无缝循环。",
+          "animate_count": 14,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-cycling.mp4",
+          "stored_path": "cases/case-05_20261223_02/artifacts/pelican-cycling.mp4",
+          "size": 1494298,
+          "mtime": "2026-12-23 00:56:10",
+          "sha256": "da323aefa6317f89baa8f82bf51f8daec10468593cd04360e63c5176bf4b1e9e",
+          "duration": "00:00:05.00",
+          "width": 800,
+          "height": 500,
+          "fps": 30.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-05_20261223_02/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-05_20261223_02/preview/poster.jpg",
+          "size": 41409,
+          "mtime": "2026-12-23 01:59:47",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        },
+        {
+          "filename": "original-svg-check.png",
+          "stored_path": "cases/case-05_20261223_02/preview/original-svg-check.png",
+          "size": 75255,
+          "mtime": "2026-12-23 00:35:27",
+          "note": "原工作目录中的 SVG 检查截图"
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "未发现独立保存的生成脚本；会话目录仅保留 SVG 与 MP4。"
+      ]
+    },
+    {
+      "id": "case-06",
+      "folder": "case-06_20261223_03",
+      "session_id": "6b2aa43298c34710f69b60a3",
+      "model": {
+        "display_name": "DeepSeek-V4-Pro",
+        "config_name": "DeepSeek-V4-Pro-Official",
+        "source": "renderer 日志 chat_model=DeepSeek-V4-Pro-Official + MetadataHandler model_info（display_model_name = DeepSeek-V4-Pro）+ 本地模型选择记录",
+        "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+      },
+      "date_label": "2026.12.23",
+      "time_label": "00:36—01:08",
+      "accent": "#3F6650",
+      "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。 → 安装 imageio-ffmpeg 并重新编码为 H.264 格式 → 导出SVG格式的鹈鹕骑自行车的动漫",
+      "prompt_note": "从 MetadataHandler 会话元数据提取。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican_bike.svg",
+          "stored_path": "cases/case-06_20261223_03/artifacts/pelican_bike.svg",
+          "size": 11128,
+          "mtime": "2026-12-23 15:30:52",
+          "sha256": "b8c508e33ef2f0b43f1ec0e2dfd8620fb8f8c67609817ca14b9ad70d8e4e0237",
+          "viewBox": "0 0 720 470",
+          "title": "Pelican riding a bicycle",
+          "desc": "5-second looping animation of a pelican pedaling a bicycle.",
+          "animate_count": 11,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican_bike.mp4",
+          "stored_path": "cases/case-06_20261223_03/artifacts/pelican_bike.mp4",
+          "size": 735372,
+          "mtime": "2026-12-23 01:08:41",
+          "sha256": "cd2afbd775feb0da6272cca76c6df5eae3c2c7ae5fba93c9c98bf9d040cc74fe",
+          "duration": "00:00:05.00",
+          "width": 1440,
+          "height": 940,
+          "fps": 30.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-06_20261223_03/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "render_pelican.py",
+          "stored_path": "cases/case-06_20261223_03/source/render_pelican.py",
+          "size": 8506,
+          "mtime": "2026-12-23 01:08:25",
+          "note": "同目录 MP4 渲染脚本（Pillow 逐帧绘制 + OpenCV 写视频）"
+        },
+        {
+          "filename": "export_svg.py",
+          "stored_path": "cases/case-06_20261223_03/source/export_svg.py",
+          "size": 7311,
+          "mtime": "2026-12-23 15:30:47",
+          "note": "同目录 SVG 导出脚本（离线采样腿部 IK，将角度写入 SMIL 关键帧；对应 15:30 补生成的 SVG）"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-06_20261223_03/preview/poster.jpg",
+          "size": 34455,
+          "mtime": "2026-12-23 01:59:47",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "SVG 为 12 月 23 日 15:30 补充导出：会话追加指令「导出SVG格式的鹈鹕骑自行车的动漫」，源目录新增 pelican_bike.svg 与 export_svg.py。",
+        "该 SVG 为纯 SMIL 动画（11 个 animateTransform，无 JavaScript），viewBox 0 0 720 470 与 MP4 同比例。"
+      ]
+    },
+    {
+      "id": "case-07",
+      "folder": "case-07_20261223_04",
+      "session_id": "6b2aa44d98c34710f69b60b0",
+      "model": {
+        "display_name": "GLM-5.3-Flash",
+        "config_name": "glm-5.3-flash",
+        "source": "renderer 日志 chat_model + MetadataHandler model_info（display_model_name = GLM-5.3-Flash）+ 本地模型选择记录",
+        "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+      },
+      "date_label": "2026.12.23",
+      "time_label": "00:34—00:55",
+      "accent": "#A63E32",
+      "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 把这段动画导出为 MP4 视频",
+      "prompt_note": "从 MetadataHandler 会话元数据提取。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-cyclist.svg",
+          "stored_path": "cases/case-07_20261223_04/artifacts/pelican-cyclist.svg",
+          "size": 12838,
+          "mtime": "2026-12-23 00:39:25",
+          "sha256": "7ac83dc359f74ce216ad7e06ee1d6824ece7770a319b3aa0d2b92f90953609a3",
+          "viewBox": "0 0 800 450",
+          "title": "鹈鹕骑自行车 · 5 秒循环动画",
+          "desc": null,
+          "animate_count": 30,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-cyclist.mp4",
+          "stored_path": "cases/case-07_20261223_04/artifacts/pelican-cyclist.mp4",
+          "size": 545624,
+          "mtime": "2026-12-23 00:55:41",
+          "sha256": "312b7dd05b878a5e654922fc6481045ae015c2f573541dba98957fe35adacc2f",
+          "duration": "00:00:05.00",
+          "width": 800,
+          "height": 450,
+          "fps": 30.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-07_20261223_04/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "gen_pelican.py",
+          "stored_path": "cases/case-07_20261223_04/source/gen_pelican.py",
+          "size": 11650,
+          "mtime": "2026-12-23 00:39:21",
+          "note": "生成脚本最终版本（共享临时路径；00:39:21 最后修改，对应本用例 SVG 00:39:25）"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-07_20261223_04/preview/poster.jpg",
+          "size": 34513,
+          "mtime": "2026-12-23 01:59:47",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "本地临时目录 的 gen_pelican.py 为多条会话共用路径；最终版本对应本用例（GLM-5.3-Flash）的 SVG 生成时间。"
+      ]
+    },
+    {
+      "id": "case-08",
+      "folder": "case-08_20261223_05",
+      "session_id": "6b2aa45c98c34710f69b60bb",
+      "model": {
+        "display_name": "Qwen3.8-Flash",
+        "config_name": "qwen3.8-flash",
+        "source": "renderer 日志 chat_model + MetadataHandler model_info（display_model_name = Qwen3.8-Flash）+ 本地模型选择记录",
+        "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+      },
+      "date_label": "2026.12.23",
+      "time_label": "00:28—00:34",
+      "accent": "#4A6FA5",
+      "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。",
+      "prompt_note": "从 MetadataHandler 会话元数据提取。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-cycling.svg",
+          "stored_path": "cases/case-08_20261223_05/artifacts/pelican-cycling.svg",
+          "size": 13065,
+          "mtime": "2026-12-23 00:28:49",
+          "sha256": "d52232aec650b9444715e4c5b66d4466464dc7d8ee8ae260174b8a6184435c49",
+          "viewBox": "0 0 800 500",
+          "title": null,
+          "desc": null,
+          "animate_count": 14,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-cycling.mp4",
+          "stored_path": "cases/case-08_20261223_05/artifacts/pelican-cycling.mp4",
+          "size": 864376,
+          "mtime": "2026-12-23 00:34:42",
+          "sha256": "d39cac162c10df6d3c05ea868527af8326c9cf3f95d7a3666da5dd897aea01b1",
+          "duration": "00:00:05.00",
+          "width": 1600,
+          "height": 1000,
+          "fps": 25.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-08_20261223_05/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "render_pelican_mp4.py",
+          "stored_path": "cases/case-08_20261223_05/source/render_pelican_mp4.py",
+          "size": 1698,
+          "mtime": "2026-12-23 00:34:11",
+          "note": "MP4 渲染脚本（日志显示 qwen3.8-flash 于 00:34:11 编辑，本用例 MP4 于 00:34:42 产出）"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-08_20261223_05/preview/poster.jpg",
+          "size": 38950,
+          "mtime": "2026-12-23 01:59:48",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "gen_pelican.py 曾被本用例使用，但同一临时路径随后被 GLM-5.3-Flash 覆盖，故未将最终版脚本归入本用例。"
+      ]
+    },
+    {
+      "id": "case-09",
+      "folder": "case-09_20261223_06",
+      "session_id": "6b2aa47298c34710f69b60c8",
+      "model": {
+        "display_name": "Step-5",
+        "config_name": "step-5-preview",
+        "source": "renderer 日志 chat_model=step-5-preview + MetadataHandler model_info（display_model_name = Step-5）+ 本地模型选择记录",
+        "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+      },
+      "date_label": "2026.12.23",
+      "time_label": "00:27—00:33",
+      "accent": "#5E5A52",
+      "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。",
+      "prompt_note": "从 MetadataHandler 会话元数据提取。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-bicycle.svg",
+          "stored_path": "cases/case-09_20261223_06/artifacts/pelican-bicycle.svg",
+          "size": 8942,
+          "mtime": "2026-12-23 00:27:28",
+          "sha256": "4e72813609fcf996f939d7815cd9ca9eb4e378bef740daec1fdd28d95c7d0d5a",
+          "viewBox": "0 0 1000 650",
+          "title": "骑自行车的鹈鹕",
+          "desc": "一只侧身的鹈鹕骑着绿色自行车，双脚交替踩踏，车轮同步转动。固定镜头，五秒无缝循环。",
+          "animate_count": 9,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-bicycle.mp4",
+          "stored_path": "cases/case-09_20261223_06/artifacts/pelican-bicycle.mp4",
+          "size": 751802,
+          "mtime": "2026-12-23 00:33:09",
+          "sha256": "e9678509c7be2fc810ed219991b9af8b91a16bc43818ff8ae90b608325b64753",
+          "duration": "00:00:05.00",
+          "width": 1000,
+          "height": 650,
+          "fps": 30.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-09_20261223_06/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-09_20261223_06/preview/poster.jpg",
+          "size": 51386,
+          "mtime": "2026-12-23 01:59:48",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "日志中曾引用 本地临时目录中的 pelican-preview.html，但该文件当前已不在磁盘上；未发现独立生成脚本。"
+      ]
+    },
+    {
+      "id": "case-10",
+      "folder": "case-10_20261223_10",
+      "session_id": "6b2b775998c34710f69b64f4",
+      "model": {
+        "display_name": "GLM-5.4",
+        "config_name": "glm-5.4",
+        "source": "renderer 日志 chat_model=glm-5.4 + MetadataHandler model_info（display_model_name = GLM-5.4）+ 本地模型选择记录",
+        "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+      },
+      "date_label": "2026.12.23",
+      "time_label": "15:29—15:32",
+      "accent": "#2C6E91",
+      "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 把这段动画导出为 MP4 视频",
+      "prompt_note": "从 MetadataHandler 会话元数据提取。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-bicycle.svg",
+          "stored_path": "cases/case-10_20261223_10/artifacts/pelican-bicycle.svg",
+          "size": 11103,
+          "mtime": "2026-12-23 15:29:09",
+          "sha256": "74d91cd5d2da54059885914e21e5406f0dc205f987178621699275a5d1b96c97",
+          "viewBox": "0 0 800 500",
+          "title": null,
+          "desc": null,
+          "animate_count": 16,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-bicycle.mp4",
+          "stored_path": "cases/case-10_20261223_10/artifacts/pelican-bicycle.mp4",
+          "size": 1094963,
+          "mtime": "2026-12-23 15:32:06",
+          "sha256": "dd1dc60b06e57761bc396aab0fa5884e2d23613afe31bdbcf961e9d87542a4a7",
+          "duration": "00:00:05.00",
+          "width": 1600,
+          "height": 1000,
+          "fps": 30.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-10_20261223_10/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "gen_pelican.py",
+          "stored_path": "cases/case-10_20261223_10/source/gen_pelican.py",
+          "size": 7259,
+          "mtime": "2026-12-23 15:29:07",
+          "note": "SVG 生成脚本（IK 采样写入腿部关键帧；本地临时目录 补充检索）"
+        },
+        {
+          "filename": "render_pelican.py",
+          "stored_path": "cases/case-10_20261223_10/source/render_pelican.py",
+          "size": 1363,
+          "mtime": "2026-12-23 15:31:42",
+          "note": "MP4 渲染脚本（Playwright 逐帧截图 + imageio-ffmpeg；本地临时目录 补充检索）"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-10_20261223_10/preview/poster.jpg",
+          "size": 33066,
+          "mtime": "2026-12-23 15:50:27",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        },
+        {
+          "filename": "original-svg-check.png",
+          "stored_path": "cases/case-10_20261223_10/preview/original-svg-check.png",
+          "size": 63333,
+          "mtime": "2026-12-23 15:29:26",
+          "note": "原工作目录中的 SVG 检查截图"
+        },
+        {
+          "filename": "original-svg-check-2.png",
+          "stored_path": "cases/case-10_20261223_10/preview/original-svg-check-2.png",
+          "size": 63083,
+          "mtime": "2026-12-23 15:29:39",
+          "note": "原工作目录中的 SVG 姿态检查截图"
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "本地临时目录 的 gen_pelican.py / render_pelican.py 为临时共享路径，归属依据 renderer 日志中本会话的写入记录与文件时间。"
+      ]
+    },
+    {
+      "id": "case-11",
+      "folder": "case-11_20261223_11",
+      "session_id": "6b2b776c98c34710f69b6503",
+      "model": {
+        "display_name": "MiniMax-M4",
+        "config_name": "minimax-m4",
+        "source": "renderer 日志 chat_model=minimax-m4 + MetadataHandler model_info（display_model_name = MiniMax-M4）+ 本地模型选择记录",
+        "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+      },
+      "date_label": "2026.12.23",
+      "time_label": "15:33—15:39",
+      "accent": "#9B3F63",
+      "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。",
+      "prompt_note": "从 MetadataHandler 会话元数据提取。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-bicycle.svg",
+          "stored_path": "cases/case-11_20261223_11/artifacts/pelican-bicycle.svg",
+          "size": 17133,
+          "mtime": "2026-12-23 15:33:43",
+          "sha256": "d074d86d23eb533fbd8189ee505d23b8dccdad8c993e8d504c247dffbf9be550",
+          "viewBox": "0 0 800 520",
+          "title": "鹈鹕骑自行车",
+          "desc": "一只侧身的鹈鹕骑着自行车，双脚交替踩踏，车轮同步转动。5 秒无缝循环，固定镜头。",
+          "animate_count": 16,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-bicycle.mp4",
+          "stored_path": "cases/case-11_20261223_11/artifacts/pelican-bicycle.mp4",
+          "size": 2886732,
+          "mtime": "2026-12-23 15:39:38",
+          "sha256": "eed5c52947b38a9d56d02c92b3ef3945659fd798db191be7971798e50f4d02ff",
+          "duration": "00:00:05.00",
+          "width": 1600,
+          "height": 1040,
+          "fps": 60.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-11_20261223_11/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "gen_pelican.js",
+          "stored_path": "cases/case-11_20261223_11/source/gen_pelican.js",
+          "size": 13019,
+          "mtime": "2026-12-23 15:33:38",
+          "note": "SVG 生成脚本（Node.js；本地临时目录 补充检索）"
+        },
+        {
+          "filename": "render_pelican.js",
+          "stored_path": "cases/case-11_20261223_11/source/render_pelican.js",
+          "size": 1606,
+          "mtime": "2026-12-23 15:38:49",
+          "note": "MP4 帧序列渲染脚本（Playwright 逐帧定位 SMIL 时间轴；本地临时目录 补充检索）"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-11_20261223_11/preview/poster.jpg",
+          "size": 47429,
+          "mtime": "2026-12-23 15:50:28",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        },
+        {
+          "filename": "original-svg-t030.png",
+          "stored_path": "cases/case-11_20261223_11/preview/original-svg-t030.png",
+          "size": 180810,
+          "mtime": "2026-12-23 15:32:44",
+          "note": "原工作目录中的 SVG 0.30s 帧检查截图"
+        },
+        {
+          "filename": "original-svg-t0625.png",
+          "stored_path": "cases/case-11_20261223_11/preview/original-svg-t0625.png",
+          "size": 174896,
+          "mtime": "2026-12-23 15:33:56",
+          "note": "原工作目录中的 SVG 0.625s 帧检查截图"
+        },
+        {
+          "filename": "original-svg-t1875.png",
+          "stored_path": "cases/case-11_20261223_11/preview/original-svg-t1875.png",
+          "size": 176387,
+          "mtime": "2026-12-23 15:34:16",
+          "note": "原工作目录中的 SVG 1.875s 帧检查截图"
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "本地临时目录 的 gen_pelican.js / render_pelican.js 为临时共享路径，归属依据 renderer 日志中本会话的写入记录与文件时间。",
+        "MP4 规格为 1600×1040、60 fps（300 帧、5 秒）。"
+      ]
+    },
+    {
+      "id": "case-12",
+      "folder": "case-12_20261223_12",
+      "session_id": "6b2b778098c34710f69b6513",
+      "model": {
+        "display_name": "Qwen4-Max",
+        "config_name": "qwen4-max",
+        "source": "renderer 日志 chat_model=qwen4-max + MetadataHandler model_info（display_model_name = Qwen4-Max）+ 本地模型选择记录",
+        "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+      },
+      "date_label": "2026.12.23",
+      "time_label": "15:30—15:35",
+      "accent": "#4F5D95",
+      "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 把这段动画导出为 MP4 视频",
+      "prompt_note": "从 MetadataHandler 会话元数据提取。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-bicycle.svg",
+          "stored_path": "cases/case-12_20261223_12/artifacts/pelican-bicycle.svg",
+          "size": 9836,
+          "mtime": "2026-12-23 15:30:24",
+          "sha256": "639762011c24e7fc8edfb7809b8f2f95e14d2df2cf93d7144dc67980c7a1d39b",
+          "viewBox": "0 0 800 500",
+          "title": "鹈鹕骑自行车 · 5 秒无缝循环",
+          "desc": "侧视固定镜头：鹈鹕双脚交替踩踏，曲柄 2.5 秒一圈，车轮 1.25 秒一圈，链条同步传动，5 秒整体无缝循环。",
+          "animate_count": 11,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-bicycle.mp4",
+          "stored_path": "cases/case-12_20261223_12/artifacts/pelican-bicycle.mp4",
+          "size": 745419,
+          "mtime": "2026-12-23 15:35:18",
+          "sha256": "724f2f4484c25e4ad17e9cf63857c7cc800393ccd472ead9e614e05912a226b1",
+          "duration": "00:00:05.00",
+          "width": 1600,
+          "height": 1000,
+          "fps": 30.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-12_20261223_12/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "verify.py",
+          "stored_path": "cases/case-12_20261223_12/source/verify.py",
+          "size": 764,
+          "mtime": "2026-12-23 15:32:49",
+          "note": "SVG 校验脚本（本地临时工作目录）"
+        },
+        {
+          "filename": "export_mp4.py",
+          "stored_path": "cases/case-12_20261223_12/source/export_mp4.py",
+          "size": 1482,
+          "mtime": "2026-12-23 15:34:56",
+          "note": "MP4 导出脚本（本地临时工作目录）"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-12_20261223_12/preview/poster.jpg",
+          "size": 32476,
+          "mtime": "2026-12-23 15:50:28",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        },
+        {
+          "filename": "original-pose-check.png",
+          "stored_path": "cases/case-12_20261223_12/preview/original-pose-check.png",
+          "size": 98103,
+          "mtime": "2026-12-23 15:32:23",
+          "note": "原工作目录中的 SVG 姿态检查截图"
+        },
+        {
+          "filename": "original-mp4-check.png",
+          "stored_path": "cases/case-12_20261223_12/preview/original-mp4-check.png",
+          "size": 265540,
+          "mtime": "2026-12-23 15:35:29",
+          "note": "原工作目录中的 MP4 抽帧检查截图"
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "生成与导出脚本保存在 本地临时工作目录；会话目录仅保留 SVG 与 MP4。"
+      ]
+    },
+    {
+      "id": "case-13",
+      "folder": "case-13_20261223_13",
+      "session_id": "6b2b778e98c34710f69b6520",
+      "model": {
+        "display_name": "Kimi-K3.1-Pro",
+        "config_name": "kimi-k3.1-pro",
+        "source": "renderer 日志 chat_model=kimi-k3.1-pro + MetadataHandler model_info（display_model_name = Kimi-K3.1-Pro）+ 本地模型选择记录",
+        "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+      },
+      "date_label": "2026.12.23",
+      "time_label": "15:29—15:39",
+      "accent": "#7C6428",
+      "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。",
+      "prompt_note": "从 MetadataHandler 会话元数据提取。",
+      "artifacts": {
+        "svg": {
+          "filename": "pelican-bicycle.svg",
+          "stored_path": "cases/case-13_20261223_13/artifacts/pelican-bicycle.svg",
+          "size": 12580,
+          "mtime": "2026-12-23 15:29:30",
+          "sha256": "4f3958c18ef9d37a362249d2eb250b7f3cafca0c81b901316eaf847c2f594b55",
+          "viewBox": "0 0 1200 720",
+          "title": "鹈鹕骑自行车",
+          "desc": "一只侧身鹈鹕在固定镜头中骑自行车，双脚交替踩踏，车轮与踏板同步转动，五秒无缝循环。",
+          "animate_count": 10,
+          "has_script": false
+        },
+        "mp4": {
+          "filename": "pelican-bicycle.mp4",
+          "stored_path": "cases/case-13_20261223_13/artifacts/pelican-bicycle.mp4",
+          "size": 571813,
+          "mtime": "2026-12-23 15:39:35",
+          "sha256": "0d2e36893a878343cf5c7fe992c512e0e2816208e6abeafd0681cb6a38b2dc66",
+          "duration": "00:00:05.00",
+          "width": 1200,
+          "height": 720,
+          "fps": 30.0,
+          "codec": "h264 (High) (avc1 / 0x31637661)",
+          "audio": false,
+          "poster": "cases/case-13_20261223_13/preview/poster.jpg",
+          "poster_generated": true
+        }
+      },
+      "sources": [
+        {
+          "filename": "verify_pelican_20261223.py",
+          "stored_path": "cases/case-13_20261223_13/source/verify_pelican_20261223.py",
+          "size": 1162,
+          "mtime": "2026-12-23 15:35:37",
+          "note": "SVG 首尾帧一致性校验脚本（本地临时目录 补充检索）"
+        },
+        {
+          "filename": "export_pelican_frames_20261223.py",
+          "stored_path": "cases/case-13_20261223_13/source/export_pelican_frames_20261223.py",
+          "size": 1058,
+          "mtime": "2026-12-23 15:38:25",
+          "note": "MP4 逐帧截图导出脚本（本地临时目录 补充检索）"
+        }
+      ],
+      "previews": [
+        {
+          "filename": "poster.jpg",
+          "stored_path": "cases/case-13_20261223_13/preview/poster.jpg",
+          "size": 44596,
+          "mtime": "2026-12-23 15:50:28",
+          "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+          "generated": true
+        },
+        {
+          "filename": "original-frame-0s.png",
+          "stored_path": "cases/case-13_20261223_13/preview/original-frame-0s.png",
+          "size": 91372,
+          "mtime": "2026-12-23 15:35:55",
+          "note": "原工作目录中的 SVG 0s 校验帧"
+        },
+        {
+          "filename": "original-frame-1.25s.png",
+          "stored_path": "cases/case-13_20261223_13/preview/original-frame-1.25s.png",
+          "size": 90566,
+          "mtime": "2026-12-23 15:35:55",
+          "note": "原工作目录中的 SVG 1.25s 校验帧"
+        },
+        {
+          "filename": "original-frame-5s.png",
+          "stored_path": "cases/case-13_20261223_13/preview/original-frame-5s.png",
+          "size": 91372,
+          "mtime": "2026-12-23 15:35:55",
+          "note": "原工作目录中的 SVG 5s 校验帧（用于确认首尾帧一致）"
+        }
+      ],
+      "duplicate_of": null,
+      "notes": [
+        "本地临时目录 的校验与导出脚本为临时共享路径，归属依据 renderer 日志中本会话的写入记录与文件时间。"
+      ]
+    }
+  ]
+}

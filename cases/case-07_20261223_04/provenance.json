@@ -1,0 +1,68 @@
+{
+  "id": "case-07",
+  "folder": "case-07_20261223_04",
+  "session_id": "6b2aa44d98c34710f69b60b0",
+  "model": {
+    "display_name": "GLM-5.3-Flash",
+    "config_name": "glm-5.3-flash",
+    "source": "renderer 日志 chat_model + MetadataHandler model_info（display_model_name = GLM-5.3-Flash）+ 本地模型选择记录",
+    "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+  },
+  "date_label": "2026.12.23",
+  "time_label": "00:34—00:55",
+  "accent": "#A63E32",
+  "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 把这段动画导出为 MP4 视频",
+  "prompt_note": "从 MetadataHandler 会话元数据提取。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican-cyclist.svg",
+      "stored_path": "cases/case-07_20261223_04/artifacts/pelican-cyclist.svg",
+      "size": 12838,
+      "mtime": "2026-12-23 00:39:25",
+      "sha256": "7ac83dc359f74ce216ad7e06ee1d6824ece7770a319b3aa0d2b92f90953609a3",
+      "viewBox": "0 0 800 450",
+      "title": "鹈鹕骑自行车 · 5 秒循环动画",
+      "desc": null,
+      "animate_count": 30,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican-cyclist.mp4",
+      "stored_path": "cases/case-07_20261223_04/artifacts/pelican-cyclist.mp4",
+      "size": 545624,
+      "mtime": "2026-12-23 00:55:41",
+      "sha256": "312b7dd05b878a5e654922fc6481045ae015c2f573541dba98957fe35adacc2f",
+      "duration": "00:00:05.00",
+      "width": 800,
+      "height": 450,
+      "fps": 30.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-07_20261223_04/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [
+    {
+      "filename": "gen_pelican.py",
+      "stored_path": "cases/case-07_20261223_04/source/gen_pelican.py",
+      "size": 11650,
+      "mtime": "2026-12-23 00:39:21",
+      "note": "生成脚本最终版本（共享临时路径；00:39:21 最后修改，对应本用例 SVG 00:39:25）"
+    }
+  ],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-07_20261223_04/preview/poster.jpg",
+      "size": 34513,
+      "mtime": "2026-12-23 01:59:47",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "本地临时目录 的 gen_pelican.py 为多条会话共用路径；最终版本对应本用例（GLM-5.3-Flash）的 SVG 生成时间。"
+  ]
+}

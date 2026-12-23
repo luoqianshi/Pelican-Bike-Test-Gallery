@@ -1,0 +1,82 @@
+{
+  "id": "case-02",
+  "folder": "case-02_20261216_02",
+  "session_id": "6b2288a6afa9ea4380b06556",
+  "model": {
+    "display_name": "Seed-2.2-Turbo",
+    "config_name": "doubao-seed-2.2-turbo",
+    "source": "Trae 本地模型选择记录（display_name = Seed-2.2-Turbo）",
+    "confidence": "中（本地会话选择记录；缺少同期日志交叉验证）"
+  },
+  "date_label": "2026.12.16",
+  "time_label": "21:19",
+  "accent": "#C24B2A",
+  "prompt": null,
+  "prompt_note": "12 月 16 日会话日志不在本机现存 logs 目录中，未记录原始提示词。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican-bicycle.svg",
+      "stored_path": "cases/case-02_20261216_02/artifacts/pelican-bicycle.svg",
+      "size": 32158,
+      "mtime": "2026-12-16 21:19:15",
+      "sha256": "e1841d0c58c537701b47820a297d412fa6991f25a9aeecf06858c64fd1646a0d",
+      "viewBox": "0 0 800 520",
+      "title": "鹈鹕骑自行车 · 5 秒循环",
+      "desc": null,
+      "animate_count": 33,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican-bicycle.mp4",
+      "stored_path": "cases/case-02_20261216_02/artifacts/pelican-bicycle.mp4",
+      "size": 556894,
+      "mtime": "2026-12-16 21:19:42",
+      "sha256": "b5c1309a729762eb5ba80415797da0fe3f5b9c3df3656b60649388b88970a4ef",
+      "duration": "00:00:05.00",
+      "width": 1600,
+      "height": 1040,
+      "fps": 30.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-02_20261216_02/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [
+    {
+      "filename": "gen_pelican_svg.py",
+      "stored_path": "cases/case-02_20261216_02/source/gen_pelican_svg.py",
+      "size": 13557,
+      "mtime": "2026-12-16 21:19:03",
+      "note": "同目录 SVG 生成脚本"
+    },
+    {
+      "filename": "export_mp4.py",
+      "stored_path": "cases/case-02_20261216_02/source/export_mp4.py",
+      "size": 2298,
+      "mtime": "2026-12-16 21:15:16",
+      "note": "MP4 导出脚本（本地临时目录 补充检索）"
+    }
+  ],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-02_20261216_02/preview/poster.jpg",
+      "size": 44552,
+      "mtime": "2026-12-23 01:59:47",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    },
+    {
+      "filename": "original-export-check.png",
+      "stored_path": "cases/case-02_20261216_02/preview/original-export-check.png",
+      "size": 353948,
+      "mtime": "2026-12-16 21:19:53",
+      "note": "原工作目录中的导出检查帧"
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "显示名取本地模型列表映射的 display_name：Seed-2.2-Turbo；配置名 doubao-seed-2.2-turbo。"
+  ]
+}

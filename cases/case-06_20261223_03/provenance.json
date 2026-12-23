@@ -1,0 +1,76 @@
+{
+  "id": "case-06",
+  "folder": "case-06_20261223_03",
+  "session_id": "6b2aa43298c34710f69b60a3",
+  "model": {
+    "display_name": "DeepSeek-V4-Pro",
+    "config_name": "DeepSeek-V4-Pro-Official",
+    "source": "renderer 日志 chat_model=DeepSeek-V4-Pro-Official + MetadataHandler model_info（display_model_name = DeepSeek-V4-Pro）+ 本地模型选择记录",
+    "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+  },
+  "date_label": "2026.12.23",
+  "time_label": "00:36—01:08",
+  "accent": "#3F6650",
+  "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。 → 安装 imageio-ffmpeg 并重新编码为 H.264 格式 → 导出SVG格式的鹈鹕骑自行车的动漫",
+  "prompt_note": "从 MetadataHandler 会话元数据提取。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican_bike.svg",
+      "stored_path": "cases/case-06_20261223_03/artifacts/pelican_bike.svg",
+      "size": 11128,
+      "mtime": "2026-12-23 15:30:52",
+      "sha256": "b8c508e33ef2f0b43f1ec0e2dfd8620fb8f8c67609817ca14b9ad70d8e4e0237",
+      "viewBox": "0 0 720 470",
+      "title": "Pelican riding a bicycle",
+      "desc": "5-second looping animation of a pelican pedaling a bicycle.",
+      "animate_count": 11,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican_bike.mp4",
+      "stored_path": "cases/case-06_20261223_03/artifacts/pelican_bike.mp4",
+      "size": 735372,
+      "mtime": "2026-12-23 01:08:41",
+      "sha256": "cd2afbd775feb0da6272cca76c6df5eae3c2c7ae5fba93c9c98bf9d040cc74fe",
+      "duration": "00:00:05.00",
+      "width": 1440,
+      "height": 940,
+      "fps": 30.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-06_20261223_03/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [
+    {
+      "filename": "render_pelican.py",
+      "stored_path": "cases/case-06_20261223_03/source/render_pelican.py",
+      "size": 8506,
+      "mtime": "2026-12-23 01:08:25",
+      "note": "同目录 MP4 渲染脚本（Pillow 逐帧绘制 + OpenCV 写视频）"
+    },
+    {
+      "filename": "export_svg.py",
+      "stored_path": "cases/case-06_20261223_03/source/export_svg.py",
+      "size": 7311,
+      "mtime": "2026-12-23 15:30:47",
+      "note": "同目录 SVG 导出脚本（离线采样腿部 IK，将角度写入 SMIL 关键帧；对应 15:30 补生成的 SVG）"
+    }
+  ],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-06_20261223_03/preview/poster.jpg",
+      "size": 34455,
+      "mtime": "2026-12-23 01:59:47",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "SVG 为 12 月 23 日 15:30 补充导出：会话追加指令「导出SVG格式的鹈鹕骑自行车的动漫」，源目录新增 pelican_bike.svg 与 export_svg.py。",
+    "该 SVG 为纯 SMIL 动画（11 个 animateTransform，无 JavaScript），viewBox 0 0 720 470 与 MP4 同比例。"
+  ]
+}

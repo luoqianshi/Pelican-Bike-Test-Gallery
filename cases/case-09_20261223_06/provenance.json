@@ -1,0 +1,60 @@
+{
+  "id": "case-09",
+  "folder": "case-09_20261223_06",
+  "session_id": "6b2aa47298c34710f69b60c8",
+  "model": {
+    "display_name": "Step-5",
+    "config_name": "step-5-preview",
+    "source": "renderer 日志 chat_model=step-5-preview + MetadataHandler model_info（display_model_name = Step-5）+ 本地模型选择记录",
+    "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+  },
+  "date_label": "2026.12.23",
+  "time_label": "00:27—00:33",
+  "accent": "#5E5A52",
+  "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。",
+  "prompt_note": "从 MetadataHandler 会话元数据提取。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican-bicycle.svg",
+      "stored_path": "cases/case-09_20261223_06/artifacts/pelican-bicycle.svg",
+      "size": 8942,
+      "mtime": "2026-12-23 00:27:28",
+      "sha256": "4e72813609fcf996f939d7815cd9ca9eb4e378bef740daec1fdd28d95c7d0d5a",
+      "viewBox": "0 0 1000 650",
+      "title": "骑自行车的鹈鹕",
+      "desc": "一只侧身的鹈鹕骑着绿色自行车，双脚交替踩踏，车轮同步转动。固定镜头，五秒无缝循环。",
+      "animate_count": 9,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican-bicycle.mp4",
+      "stored_path": "cases/case-09_20261223_06/artifacts/pelican-bicycle.mp4",
+      "size": 751802,
+      "mtime": "2026-12-23 00:33:09",
+      "sha256": "e9678509c7be2fc810ed219991b9af8b91a16bc43818ff8ae90b608325b64753",
+      "duration": "00:00:05.00",
+      "width": 1000,
+      "height": 650,
+      "fps": 30.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-09_20261223_06/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-09_20261223_06/preview/poster.jpg",
+      "size": 51386,
+      "mtime": "2026-12-23 01:59:48",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "日志中曾引用 本地临时目录中的 pelican-preview.html，但该文件当前已不在磁盘上；未发现独立生成脚本。"
+  ]
+}

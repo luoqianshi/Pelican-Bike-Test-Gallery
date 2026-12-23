@@ -1,0 +1,67 @@
+{
+  "id": "case-05",
+  "folder": "case-05_20261223_02",
+  "session_id": "6b2aa40298c34710f69b6093",
+  "model": {
+    "display_name": "MiMo-V2.6-Pro",
+    "config_name": "mimo-v2.6-pro",
+    "source": "renderer 日志 chat_model + MetadataHandler model_info（display_model_name = MiMo-V2.6-Pro）+ 本地模型选择记录",
+    "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+  },
+  "date_label": "2026.12.23",
+  "time_label": "00:33—00:56",
+  "accent": "#B07A1E",
+  "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 MP4 视频文件",
+  "prompt_note": "从 MetadataHandler 会话元数据提取。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican-cycling.svg",
+      "stored_path": "cases/case-05_20261223_02/artifacts/pelican-cycling.svg",
+      "size": 10960,
+      "mtime": "2026-12-23 00:33:52",
+      "sha256": "584131f082f156ea0bd6839fc0ba73835af11409c090474781900a53f60fdc8d",
+      "viewBox": "0 0 800 500",
+      "title": "鹈鹕骑自行车 - 5 秒循环动画",
+      "desc": "侧身鹈鹕骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，纯 SVG 绘制，5 秒无缝循环。",
+      "animate_count": 14,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican-cycling.mp4",
+      "stored_path": "cases/case-05_20261223_02/artifacts/pelican-cycling.mp4",
+      "size": 1494298,
+      "mtime": "2026-12-23 00:56:10",
+      "sha256": "da323aefa6317f89baa8f82bf51f8daec10468593cd04360e63c5176bf4b1e9e",
+      "duration": "00:00:05.00",
+      "width": 800,
+      "height": 500,
+      "fps": 30.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-05_20261223_02/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-05_20261223_02/preview/poster.jpg",
+      "size": 41409,
+      "mtime": "2026-12-23 01:59:47",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    },
+    {
+      "filename": "original-svg-check.png",
+      "stored_path": "cases/case-05_20261223_02/preview/original-svg-check.png",
+      "size": 75255,
+      "mtime": "2026-12-23 00:35:27",
+      "note": "原工作目录中的 SVG 检查截图"
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "未发现独立保存的生成脚本；会话目录仅保留 SVG 与 MP4。"
+  ]
+}

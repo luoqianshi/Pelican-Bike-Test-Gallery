@@ -1,0 +1,89 @@
+{
+  "id": "case-10",
+  "folder": "case-10_20261223_10",
+  "session_id": "6b2b775998c34710f69b64f4",
+  "model": {
+    "display_name": "GLM-5.4",
+    "config_name": "glm-5.4",
+    "source": "renderer 日志 chat_model=glm-5.4 + MetadataHandler model_info（display_model_name = GLM-5.4）+ 本地模型选择记录",
+    "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+  },
+  "date_label": "2026.12.23",
+  "time_label": "15:29—15:32",
+  "accent": "#2C6E91",
+  "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 把这段动画导出为 MP4 视频",
+  "prompt_note": "从 MetadataHandler 会话元数据提取。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican-bicycle.svg",
+      "stored_path": "cases/case-10_20261223_10/artifacts/pelican-bicycle.svg",
+      "size": 11103,
+      "mtime": "2026-12-23 15:29:09",
+      "sha256": "74d91cd5d2da54059885914e21e5406f0dc205f987178621699275a5d1b96c97",
+      "viewBox": "0 0 800 500",
+      "title": null,
+      "desc": null,
+      "animate_count": 16,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican-bicycle.mp4",
+      "stored_path": "cases/case-10_20261223_10/artifacts/pelican-bicycle.mp4",
+      "size": 1094963,
+      "mtime": "2026-12-23 15:32:06",
+      "sha256": "dd1dc60b06e57761bc396aab0fa5884e2d23613afe31bdbcf961e9d87542a4a7",
+      "duration": "00:00:05.00",
+      "width": 1600,
+      "height": 1000,
+      "fps": 30.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-10_20261223_10/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [
+    {
+      "filename": "gen_pelican.py",
+      "stored_path": "cases/case-10_20261223_10/source/gen_pelican.py",
+      "size": 7259,
+      "mtime": "2026-12-23 15:29:07",
+      "note": "SVG 生成脚本（IK 采样写入腿部关键帧；本地临时目录 补充检索）"
+    },
+    {
+      "filename": "render_pelican.py",
+      "stored_path": "cases/case-10_20261223_10/source/render_pelican.py",
+      "size": 1363,
+      "mtime": "2026-12-23 15:31:42",
+      "note": "MP4 渲染脚本（Playwright 逐帧截图 + imageio-ffmpeg；本地临时目录 补充检索）"
+    }
+  ],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-10_20261223_10/preview/poster.jpg",
+      "size": 33066,
+      "mtime": "2026-12-23 15:50:27",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    },
+    {
+      "filename": "original-svg-check.png",
+      "stored_path": "cases/case-10_20261223_10/preview/original-svg-check.png",
+      "size": 63333,
+      "mtime": "2026-12-23 15:29:26",
+      "note": "原工作目录中的 SVG 检查截图"
+    },
+    {
+      "filename": "original-svg-check-2.png",
+      "stored_path": "cases/case-10_20261223_10/preview/original-svg-check-2.png",
+      "size": 63083,
+      "mtime": "2026-12-23 15:29:39",
+      "note": "原工作目录中的 SVG 姿态检查截图"
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "本地临时目录 的 gen_pelican.py / render_pelican.py 为临时共享路径，归属依据 renderer 日志中本会话的写入记录与文件时间。"
+  ]
+}

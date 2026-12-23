@@ -1,0 +1,87 @@
+{
+  "id": "case-04",
+  "folder": "case-04_20261222_01",
+  "session_id": "6b2a8a4998c34710f69b5f34",
+  "model": {
+    "display_name": "Kimi-K3.2-Flash",
+    "config_name": "kimi-k3.2-flash",
+    "source": "renderer 日志 chat_model + MetadataHandler model_info（display_model_name = Kimi-K3.2-Flash）+ 本地模型选择记录",
+    "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+  },
+  "date_label": "2026.12.22",
+  "time_label": "22:39—23:01",
+  "accent": "#7B4B8E",
+  "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。",
+  "prompt_note": "从 MetadataHandler 会话元数据提取。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican_bicycle.svg",
+      "stored_path": "cases/case-04_20261222_01/artifacts/pelican_bicycle.svg",
+      "size": 135340,
+      "mtime": "2026-12-22 22:42:44",
+      "sha256": "7f4e3bf238c5e6dab7405a1e3c1e3b4d53e7425092ea882cb12ec98ed20db565",
+      "viewBox": "0 0 960 600",
+      "title": "鹈鹕侧身骑自行车 — 5 秒无缝循环动画",
+      "desc": "纯 SVG SMIL 动画：一只戴绿色围巾的白鹈鹕侧身骑着绿色自行车，双脚交替踩踏，曲柄、链条与车轮按传动比同步转动。镜头固定，无任何外部图片。",
+      "animate_count": 31,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican_bicycle.mp4",
+      "stored_path": "cases/case-04_20261222_01/artifacts/pelican_bicycle.mp4",
+      "size": 2300276,
+      "mtime": "2026-12-22 23:01:56",
+      "sha256": "b0b4b2600bd40f355995732dc515908685219c43e56b74da11b71283d78e02d7",
+      "duration": "00:00:05.00",
+      "width": 1920,
+      "height": 1200,
+      "fps": 60.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-04_20261222_01/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [
+    {
+      "filename": "gen_svg.py",
+      "stored_path": "cases/case-04_20261222_01/source/gen_svg.py",
+      "size": 32689,
+      "mtime": "2026-12-22 22:42:37",
+      "note": "SVG 生成脚本（本地临时目录 补充检索）"
+    },
+    {
+      "filename": "verify_svg.py",
+      "stored_path": "cases/case-04_20261222_01/source/verify_svg.py",
+      "size": 6591,
+      "mtime": "2026-12-22 22:40:46",
+      "note": "SVG 校验脚本"
+    },
+    {
+      "filename": "export_mp4.py",
+      "stored_path": "cases/case-04_20261222_01/source/export_mp4.py",
+      "size": 3532,
+      "mtime": "2026-12-22 22:59:47",
+      "note": "MP4 导出脚本"
+    }
+  ],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-04_20261222_01/preview/poster.jpg",
+      "size": 45728,
+      "mtime": "2026-12-23 01:59:47",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    },
+    {
+      "filename": "original-contact-sheet.png",
+      "stored_path": "cases/case-04_20261222_01/preview/original-contact-sheet.png",
+      "size": 827813,
+      "mtime": "2026-12-22 22:43:24",
+      "note": "原工作目录中的循环动画检查拼图"
+    }
+  ],
+  "duplicate_of": null,
+  "notes": []
+}

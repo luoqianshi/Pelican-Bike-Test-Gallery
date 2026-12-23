@@ -1,0 +1,82 @@
+{
+  "id": "case-03",
+  "folder": "case-03_20261216_03",
+  "session_id": "6b2295b7afa9ea4380b0666d",
+  "model": {
+    "display_name": "Coze-2.2-Turbo",
+    "config_name": "Kuka-T",
+    "source": "Trae 本地模型选择记录（solo_agent = Kuka-T；display_name = Coze-2.2-Turbo）；12 月 21 日日志中该会话选中模型同为 Kuka-T",
+    "confidence": "较高（本地模型记录 + 后续日志一致）"
+  },
+  "date_label": "2026.12.16",
+  "time_label": "21:58—22:11",
+  "accent": "#2B4C7E",
+  "prompt": null,
+  "prompt_note": "12 月 16 日会话日志不在本机现存 logs 目录中，未记录原始提示词。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican-bicycle.svg",
+      "stored_path": "cases/case-03_20261216_03/artifacts/pelican-bicycle.svg",
+      "size": 38529,
+      "mtime": "2026-12-16 21:58:37",
+      "sha256": "bc6fd9fd6e7a4fe7aa2917fa0c86aa838a7e78e5d60ae683c52b7091c5a77d59",
+      "viewBox": "0 0 1200 720",
+      "title": "鹈鹕骑自行车循环动画",
+      "desc": "一只白色鹈鹕侧身骑着深绿色自行车，双脚交替踩踏，脚踏、牙盘与车轮同步转动。五秒无缝循环，固定侧面镜头。",
+      "animate_count": 16,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican-bicycle.mp4",
+      "stored_path": "cases/case-03_20261216_03/artifacts/pelican-bicycle.mp4",
+      "size": 1266683,
+      "mtime": "2026-12-16 22:11:57",
+      "sha256": "190d6b4fa239e2dc3c32001d25416c55f0283fa427a63acc4d8b6a2b1114faf4",
+      "duration": "00:00:05.00",
+      "width": 1200,
+      "height": 720,
+      "fps": 60.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-03_20261216_03/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [
+    {
+      "filename": "pelican_svg_gen.js",
+      "stored_path": "cases/case-03_20261216_03/source/pelican_svg_gen.js",
+      "size": 14711,
+      "mtime": "2026-12-16 21:58:19",
+      "note": "SVG 生成脚本（本地临时目录 补充检索）"
+    }
+  ],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-03_20261216_03/preview/poster.jpg",
+      "size": 49572,
+      "mtime": "2026-12-23 01:59:47",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    },
+    {
+      "filename": "original-side-frame.png",
+      "stored_path": "cases/case-03_20261216_03/preview/original-side-frame.png",
+      "size": 147414,
+      "mtime": "2026-12-16 22:01:04",
+      "note": "原工作目录中的侧视检查截图"
+    },
+    {
+      "filename": "original-mp4-check.png",
+      "stored_path": "cases/case-03_20261216_03/preview/original-mp4-check.png",
+      "size": 280746,
+      "mtime": "2026-12-16 22:12:44",
+      "note": "原工作目录中的 MP4 检查截图"
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "Kuka-T 为配置名，模型列表中显示名为 Coze-2.2-Turbo。"
+  ]
+}

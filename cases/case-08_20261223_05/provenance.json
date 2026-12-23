@@ -1,0 +1,68 @@
+{
+  "id": "case-08",
+  "folder": "case-08_20261223_05",
+  "session_id": "6b2aa45c98c34710f69b60bb",
+  "model": {
+    "display_name": "Qwen3.8-Flash",
+    "config_name": "qwen3.8-flash",
+    "source": "renderer 日志 chat_model + MetadataHandler model_info（display_model_name = Qwen3.8-Flash）+ 本地模型选择记录",
+    "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+  },
+  "date_label": "2026.12.23",
+  "time_label": "00:28—00:34",
+  "accent": "#4A6FA5",
+  "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。",
+  "prompt_note": "从 MetadataHandler 会话元数据提取。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican-cycling.svg",
+      "stored_path": "cases/case-08_20261223_05/artifacts/pelican-cycling.svg",
+      "size": 13065,
+      "mtime": "2026-12-23 00:28:49",
+      "sha256": "d52232aec650b9444715e4c5b66d4466464dc7d8ee8ae260174b8a6184435c49",
+      "viewBox": "0 0 800 500",
+      "title": null,
+      "desc": null,
+      "animate_count": 14,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican-cycling.mp4",
+      "stored_path": "cases/case-08_20261223_05/artifacts/pelican-cycling.mp4",
+      "size": 864376,
+      "mtime": "2026-12-23 00:34:42",
+      "sha256": "d39cac162c10df6d3c05ea868527af8326c9cf3f95d7a3666da5dd897aea01b1",
+      "duration": "00:00:05.00",
+      "width": 1600,
+      "height": 1000,
+      "fps": 25.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-08_20261223_05/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [
+    {
+      "filename": "render_pelican_mp4.py",
+      "stored_path": "cases/case-08_20261223_05/source/render_pelican_mp4.py",
+      "size": 1698,
+      "mtime": "2026-12-23 00:34:11",
+      "note": "MP4 渲染脚本（日志显示 qwen3.8-flash 于 00:34:11 编辑，本用例 MP4 于 00:34:42 产出）"
+    }
+  ],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-08_20261223_05/preview/poster.jpg",
+      "size": 38950,
+      "mtime": "2026-12-23 01:59:48",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "gen_pelican.py 曾被本用例使用，但同一临时路径随后被 GLM-5.3-Flash 覆盖，故未将最终版脚本归入本用例。"
+  ]
+}

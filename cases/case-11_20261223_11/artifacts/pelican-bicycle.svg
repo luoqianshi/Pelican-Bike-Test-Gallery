@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-labelledby="t d">
+  <title id="t">鹈鹕骑自行车</title>
+  <desc id="d">一只侧身的鹈鹕骑着自行车，双脚交替踩踏，车轮同步转动。5 秒无缝循环，固定镜头。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="800" height="520"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- 背景：天空 / 太阳 / 云 / 海 / 地面 -->
+    <rect width="800" height="336" fill="url(#sky)"/>
+    <circle cx="668" cy="84" r="50" fill="#FEF3C7"/>
+    <circle cx="668" cy="84" r="34" fill="#FDE68A"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-800 0" dur="5s" repeatCount="indefinite"/>
+      <g transform="translate(120 78) scale(1)" fill="#FFFFFF">
+        <ellipse cx="0" cy="0" rx="46" ry="15"/>
+        <circle cx="-16" cy="-10" r="15"/>
+        <circle cx="8" cy="-16" r="20"/>
+        <circle cx="30" cy="-6" r="12"/>
+      </g>
+      <g transform="translate(520 124) scale(0.75)" fill="#FFFFFF">
+        <ellipse cx="0" cy="0" rx="46" ry="15"/>
+        <circle cx="-16" cy="-10" r="15"/>
+        <circle cx="8" cy="-16" r="20"/>
+        <circle cx="30" cy="-6" r="12"/>
+      </g>
+      <g transform="translate(920 78) scale(1)" fill="#FFFFFF">
+        <ellipse cx="0" cy="0" rx="46" ry="15"/>
+        <circle cx="-16" cy="-10" r="15"/>
+        <circle cx="8" cy="-16" r="20"/>
+        <circle cx="30" cy="-6" r="12"/>
+      </g>
+      <g transform="translate(1320 124) scale(0.75)" fill="#FFFFFF">
+        <ellipse cx="0" cy="0" rx="46" ry="15"/>
+        <circle cx="-16" cy="-10" r="15"/>
+        <circle cx="8" cy="-16" r="20"/>
+        <circle cx="30" cy="-6" r="12"/>
+      </g>
+    </g>
+    <rect y="336" width="800" height="72" fill="#BAE6FD"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-240 0" dur="5s" repeatCount="indefinite"/><path d="M20 352 q12 -6 24 0 t24 0" /><path d="M130 376 q14 -7 28 0 t28 0" /><path d="M60 392 q10 -5 20 0 t20 0"/><path d="M260 352 q12 -6 24 0 t24 0" /><path d="M370 376 q14 -7 28 0 t28 0" /><path d="M300 392 q10 -5 20 0 t20 0"/><path d="M500 352 q12 -6 24 0 t24 0" /><path d="M610 376 q14 -7 28 0 t28 0" /><path d="M540 392 q10 -5 20 0 t20 0"/><path d="M740 352 q12 -6 24 0 t24 0" /><path d="M850 376 q14 -7 28 0 t28 0" /><path d="M780 392 q10 -5 20 0 t20 0"/><path d="M980 352 q12 -6 24 0 t24 0" /><path d="M1090 376 q14 -7 28 0 t28 0" /><path d="M1020 392 q10 -5 20 0 t20 0"/><path d="M1220 352 q12 -6 24 0 t24 0" /><path d="M1330 376 q14 -7 28 0 t28 0" /><path d="M1260 392 q10 -5 20 0 t20 0"/>
+    </g>
+    <rect y="404" width="800" height="26" fill="#FDF3D7"/>
+    <rect y="426" width="800" height="94" fill="#EDF1F5"/>
+    <line x1="0" y1="426" x2="800" y2="426" stroke="#D1D5DB" stroke-width="2"/>
+    <line x1="0" y1="484" x2="1200" y2="484" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="56 170.19">
+      <animate attributeName="stroke-dashoffset" from="0" to="226.19" dur="0.5s" repeatCount="indefinite"/>
+    </line>
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-452.39 0" dur="1s" repeatCount="indefinite"/>
+      <ellipse cx="60" cy="462" rx="7" ry="3" fill="#D1D5DB"/>
+      <ellipse cx="210" cy="500" rx="10" ry="4" fill="#D1D5DB"/>
+      <path d="M310 512 q-3 -8 -8 -13 M310 512 q0 -9 1 -18 M310 512 q3 -8 9 -12" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <ellipse cx="512.39" cy="462" rx="7" ry="3" fill="#D1D5DB"/>
+      <ellipse cx="662.39" cy="500" rx="10" ry="4" fill="#D1D5DB"/>
+      <path d="M762.39 512 q-3 -8 -8 -13 M762.39 512 q0 -9 1 -18 M762.39 512 q3 -8 9 -12" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <ellipse cx="964.78" cy="462" rx="7" ry="3" fill="#D1D5DB"/>
+      <ellipse cx="1114.78" cy="500" rx="10" ry="4" fill="#D1D5DB"/>
+      <path d="M1214.78 512 q-3 -8 -8 -13 M1214.78 512 q0 -9 1 -18 M1214.78 512 q3 -8 9 -12" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <ellipse cx="1417.17" cy="462" rx="7" ry="3" fill="#D1D5DB"/>
+      <ellipse cx="1567.17" cy="500" rx="10" ry="4" fill="#D1D5DB"/>
+      <path d="M1667.17 512 q-3 -8 -8 -13 M1667.17 512 q0 -9 1 -18 M1667.17 512 q3 -8 9 -12" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    </g>
+    <ellipse cx="400" cy="444" rx="196" ry="9" fill="#1F2937" opacity="0.1"/>
+
+    <!-- 远侧：腿 / 曲柄 / 踏板 / 握把的翅膀 -->
+    <path d="M356 240L408.36 300.48L344 348" fill="none" stroke="#D97706" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="d" dur="2.5s" repeatCount="indefinite" values="M356 240L408.36 300.48L344 348;M356 240L410.93 298.16L344.36 342.52;M356 240L413.7 295.42L345.43 337.13;M356 240L416.63 292.19L347.2 331.93;M356 240L419.7 288.4L349.63 327;M356 240L422.83 283.98L352.68 322.43;M356 240L425.92 278.88L356.3 318.3;M356 240L428.81 273.15L360.43 314.68;M356 240L431.34 266.91L365 311.63;M356 240L433.35 260.43L369.93 309.2;M356 240L434.75 254.09L375.13 307.43;M356 240L435.57 248.31L380.52 306.36;M356 240L435.92 243.49L386 306;M356 240L436 239.89L391.48 306.36;M356 240L435.97 237.63L396.87 307.43;M356 240L435.93 236.72L402.07 309.2;M356 240L435.95 237.05L407 311.63;M356 240L435.99 238.5L411.57 314.68;M356 240L435.99 240.92L415.7 318.3;M356 240L435.89 244.17L419.32 322.43;M356 240L435.59 248.1L422.37 327;M356 240L435 252.58L424.8 331.93;M356 240L434.07 257.48L426.57 337.13;M356 240L432.72 262.68L427.64 342.52;M356 240L430.92 268.05L428 348;M356 240L428.65 273.49L427.64 353.48;M356 240L425.92 278.87L426.57 358.87;M356 240L422.75 284.1L424.8 364.07;M356 240L419.19 289.06L422.37 369;M356 240L415.33 293.67L419.32 373.57;M356 240L411.29 297.82L415.7 377.7;M356 240L407.24 301.44L411.57 381.32;M356 240L403.39 304.45L407 384.37;M356 240L399.97 306.83L402.07 386.8;M356 240L397.21 308.57L396.87 388.57;M356 240L395.22 309.73L391.48 389.64;M356 240L394 310.4L386 390;M356 240L393.45 310.69L380.52 389.64;M356 240L393.45 310.69L375.13 388.57;M356 240L393.87 310.47L369.93 386.8;M356 240L394.62 310.06L365 384.37;M356 240L395.64 309.49L360.43 381.32;M356 240L396.89 308.76L356.3 377.7;M356 240L398.34 307.88L352.68 373.57;M356 240L399.97 306.83L349.63 369;M356 240L401.79 305.6L347.2 364.07;M356 240L403.79 304.15L345.43 358.87;M356 240L405.98 302.47L344.36 353.48;M356 240L408.36 300.48L344 348"/>
+    </path>
+    
+  <g transform="translate(390 358)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="180" to="540" dur="2.5s" repeatCount="indefinite"/>
+      <line x1="0" y1="0" x2="42" y2="0" stroke="#4B5563" stroke-width="7" stroke-linecap="round"/>
+      <circle r="6" fill="#4B5563"/>
+      <g transform="translate(42 0)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="2.5s" repeatCount="indefinite"/>
+          <rect x="-16" y="1" width="32" height="6" rx="2" fill="#374151"/>
+          <path d="M-9 -14 L-1 -6 L27 -5 L27 -1 L-11 -1 L-13 -9 Z" fill="#D97706" stroke="#1F2937" stroke-width="2" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+    <g stroke="#1F2937" stroke-width="3" stroke-linejoin="round">
+      <path d="M396 184 C424 178 458 196 492 208 L494 222 C458 216 424 212 398 208 Z" fill="#C3CEDD"/>
+      <path d="M486 204 C496 202 506 207 506 215 C506 223 496 226 486 223 Z" fill="#C3CEDD"/>
+    </g>
+
+    <!-- 车轮 -->
+    
+  <g transform="translate(255 350)">
+    <circle r="86" fill="none" stroke="#1F2937" stroke-width="8"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.25s" repeatCount="indefinite"/>
+      <circle r="86" fill="none" stroke="#4B5563" stroke-width="8" stroke-dasharray="6 16.51"/>
+      <circle r="79" fill="none" stroke="#9CA3AF" stroke-width="3"/>
+      <g stroke="#9CA3AF" stroke-width="1.6" stroke-linecap="round"><line x1="7" y1="0" x2="78" y2="0"/><line x1="5.66" y1="4.11" x2="63.1" y2="45.85"/><line x1="2.16" y1="6.66" x2="24.1" y2="74.18"/><line x1="-2.16" y1="6.66" x2="-24.1" y2="74.18"/><line x1="-5.66" y1="4.11" x2="-63.1" y2="45.85"/><line x1="-7" y1="0" x2="-78" y2="0"/><line x1="-5.66" y1="-4.11" x2="-63.1" y2="-45.85"/><line x1="-2.16" y1="-6.66" x2="-24.1" y2="-74.18"/><line x1="2.16" y1="-6.66" x2="24.1" y2="-74.18"/><line x1="5.66" y1="-4.11" x2="63.1" y2="-45.85"/></g>
+      <rect x="-11" y="-66" width="22" height="7" rx="3.5" fill="#F59E0B"/>
+    </g>
+    <circle r="8" fill="#6B7280" stroke="#1F2937" stroke-width="2"/>
+  </g>
+    
+  <g transform="translate(545 350)">
+    <circle r="86" fill="none" stroke="#1F2937" stroke-width="8"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.25s" repeatCount="indefinite"/>
+      <circle r="86" fill="none" stroke="#4B5563" stroke-width="8" stroke-dasharray="6 16.51"/>
+      <circle r="79" fill="none" stroke="#9CA3AF" stroke-width="3"/>
+      <g stroke="#9CA3AF" stroke-width="1.6" stroke-linecap="round"><line x1="7" y1="0" x2="78" y2="0"/><line x1="5.66" y1="4.11" x2="63.1" y2="45.85"/><line x1="2.16" y1="6.66" x2="24.1" y2="74.18"/><line x1="-2.16" y1="6.66" x2="-24.1" y2="74.18"/><line x1="-5.66" y1="4.11" x2="-63.1" y2="45.85"/><line x1="-7" y1="0" x2="-78" y2="0"/><line x1="-5.66" y1="-4.11" x2="-63.1" y2="-45.85"/><line x1="-2.16" y1="-6.66" x2="-24.1" y2="-74.18"/><line x1="2.16" y1="-6.66" x2="24.1" y2="-74.18"/><line x1="5.66" y1="-4.11" x2="63.1" y2="-45.85"/></g>
+      <rect x="-11" y="-66" width="22" height="7" rx="3.5" fill="#F59E0B"/>
+    </g>
+    <circle r="8" fill="#6B7280" stroke="#1F2937" stroke-width="2"/>
+  </g>
+
+    <!-- 车架 -->
+    <g fill="none" stroke="#10B981" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M255 350 L390 358 L350 264 L255 350"/>
+      <path d="M352 268 L514 248"/>
+      <path d="M390 358 L519 274"/>
+      <path d="M519 274 Q530 318 545 350"/>
+    </g>
+    <line x1="511" y1="238" x2="521" y2="277" stroke="#059669" stroke-width="10" stroke-linecap="round"/>
+    <line x1="350" y1="264" x2="347" y2="252" stroke="#6B7280" stroke-width="5" stroke-linecap="round"/>
+    <path d="M314 246 h56 a7 7 0 0 1 0 14 h-44 l-12 -7 Z" fill="#374151"/>
+    <path d="M511 238 L506 218 L488 214" fill="none" stroke="#374151" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- 传动：飞轮 / 链条 -->
+    <circle cx="255" cy="350" r="11" fill="#6B7280" stroke="#374151" stroke-width="2"/>
+    <path d="M255 339 L390 333.7 A24.3 24.3 0 0 1 390 382.3 L255 361 A11 11 0 0 1 255 339 Z"
+          pathLength="200" fill="none" stroke="#374151" stroke-width="3" stroke-dasharray="6 4">
+      <animate attributeName="stroke-dashoffset" from="0" to="-10" dur="0.3125s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- 近侧：腿 / 曲柄 / 踏板 -->
+    <path d="M362 240L436.76 268.48L428 348" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="d" dur="2.5s" repeatCount="indefinite" values="M362 240L436.76 268.48L428 348;M362 240L434.52 273.78L427.64 353.48;M362 240L431.83 279.04L426.57 358.87;M362 240L428.7 284.17L424.8 364.07;M362 240L425.2 289.05L422.37 369;M362 240L421.39 293.59L419.32 373.57;M362 240L417.4 297.72L415.7 377.7;M362 240L413.35 301.34L411.57 381.32;M362 240L409.45 304.41L407 384.37;M362 240L405.88 306.89L402.07 386.8;M362 240L402.84 308.79L396.87 388.57;M362 240L400.46 310.15L391.48 389.64;M362 240L398.8 311.03L386 390;M362 240L397.82 311.53L380.52 389.64;M362 240L397.41 311.74L375.13 388.57;M362 240L397.49 311.7L369.93 386.8;M362 240L397.94 311.47L365 384.37;M362 240L398.72 311.08L360.43 381.32;M362 240L399.76 310.53L356.3 377.7;M362 240L401.03 309.83L352.68 373.57;M362 240L402.52 308.98L349.63 369;M362 240L404.21 307.96L347.2 364.07;M362 240L406.11 306.74L345.43 358.87;M362 240L408.22 305.3L344.36 353.48;M362 240L410.54 303.59L344 348;M362 240L413.08 301.57L344.36 342.52;M362 240L415.85 299.16L345.43 337.13;M362 240L418.83 296.31L347.2 331.93;M362 240L422 292.91L349.63 327;M362 240L425.31 288.9L352.68 322.43;M362 240L428.67 284.21L356.3 318.3;M362 240L431.95 278.82L360.43 314.68;M362 240L434.96 272.82L365 311.63;M362 240L437.52 266.4L369.93 309.2;M362 240L439.48 259.91L375.13 307.43;M362 240L440.81 253.77L380.52 306.36;M362 240L441.55 248.43L386 306;M362 240L441.89 244.24L391.48 306.36;M362 240L441.99 241.37L396.87 307.43;M362 240L442 239.87L402.07 309.2;M362 240L442 239.69L407 311.63;M362 240L442 240.69L411.57 314.68;M362 240L441.95 242.73L415.7 318.3;M362 240L441.8 245.66L419.32 322.43;M362 240L441.46 249.31L422.37 327;M362 240L440.84 253.55L424.8 331.93;M362 240L439.89 258.25L426.57 337.13;M362 240L438.54 263.26L427.64 342.52;M362 240L436.76 268.48L428 348"/>
+    </path>
+    
+  <g transform="translate(390 358)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.5s" repeatCount="indefinite"/>
+      <circle r="24.3" fill="#E5E7EB" fill-opacity="0.55" stroke="#4B5563" stroke-width="3"/>
+      <circle r="24.3" fill="none" stroke="#374151" stroke-width="4" stroke-dasharray="3.8 3.83"/>
+      <g stroke="#4B5563" stroke-width="2.4" stroke-linecap="round"><line x1="0" y1="0" x2="22.3" y2="0"/><line x1="0" y1="0" x2="6.89" y2="21.21"/><line x1="0" y1="0" x2="-18.04" y2="13.11"/><line x1="0" y1="0" x2="-18.04" y2="-13.11"/><line x1="0" y1="0" x2="6.89" y2="-21.21"/></g>
+      <line x1="0" y1="0" x2="42" y2="0" stroke="#374151" stroke-width="7" stroke-linecap="round"/>
+      <circle r="6" fill="#374151"/>
+      <g transform="translate(42 0)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="2.5s" repeatCount="indefinite"/>
+          <rect x="-16" y="1" width="32" height="6" rx="2" fill="#1F2937"/>
+          <path d="M-9 -14 L-1 -6 L27 -5 L27 -1 L-11 -1 L-13 -9 Z" fill="#F59E0B" stroke="#1F2937" stroke-width="2" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+    <!-- 鹈鹕 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="1.25s" repeatCount="indefinite"/>
+      <!-- 尾羽 -->
+      <path d="M284 194 C268 190 252 190 238 194 C246 202 256 210 268 214 Z" fill="#FFFFFF" stroke="#1F2937" stroke-width="3" stroke-linejoin="round"/>
+      <!-- 身体 + 脖子 + 头 -->
+      <path d="M258 206 C280 168 338 146 392 160 C404 163 412 152 418 136 C424 118 432 94 452 88 C468 83 482 91 486 105 L487 120 C484 130 474 136 464 138 C450 142 440 160 438 180 C436 206 428 228 406 240 C380 254 326 258 294 242 C274 232 264 220 258 206 Z"
+            fill="#FFFFFF" stroke="#1F2937" stroke-width="3" stroke-linejoin="round"/>
+      <!-- 冠羽 -->
+      <path d="M446 90 C438 84 428 84 422 88 C426 90 428 92 429 95 C424 95 419 97 417 100 C426 102 434 100 442 96 Z" fill="#FFFFFF" stroke="#1F2937" stroke-width="3" stroke-linejoin="round"/>
+      <!-- 喉囊 -->
+      <path d="M483 121 C520 124 566 146 606 166 C572 186 520 196 488 166 C482 154 480 136 483 121 Z" fill="#FCD34D" stroke="#1F2937" stroke-width="3" stroke-linejoin="round">
+        <animate attributeName="d" dur="1.25s" repeatCount="indefinite" calcMode="spline" keyTimes="0; 0.5; 1" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"
+                 values="M483 121 C520 124 566 146 606 166 C572 186 520 196 488 166 C482 154 480 136 483 121 Z;M483 121 C520 124 566 146 606 166 C570 194 518 204 486 170 C481 156 480 137 483 121 Z;M483 121 C520 124 566 146 606 166 C572 186 520 196 488 166 C482 154 480 136 483 121 Z"/>
+      </path>
+      <!-- 上喙 -->
+      <path d="M481 100 C520 102 572 126 610 156 C613 160 611 166 606 166 C566 146 520 124 483 121 Z" fill="#F59E0B" stroke="#1F2937" stroke-width="3" stroke-linejoin="round"/>
+      <!-- 眼睛 -->
+      <ellipse cx="467" cy="106" rx="9" ry="7.5" fill="#FDE68A"/>
+      <ellipse cx="467" cy="106" rx="4.4" ry="4.4" fill="#111827">
+        <animate attributeName="ry" dur="5s" repeatCount="indefinite" keyTimes="0; 0.46; 0.48; 0.5; 1" values="4.4; 4.4; 0.5; 4.4; 4.4"/>
+      </ellipse>
+      <circle cx="468.6" cy="104.4" r="1.4" fill="#FFFFFF"/>
+      <!-- 近侧翅膀（收拢） -->
+      <path d="M396 188 C368 172 322 178 298 200 C290 208 282 220 274 230 C302 238 352 234 384 214 C396 206 402 196 396 188 Z" fill="#F1F5F9" stroke="#1F2937" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M388 198 C360 192 322 202 292 224 M378 210 C354 208 324 216 302 230" fill="none" stroke="#1F2937" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+    </g>
+  </g>
+</svg>

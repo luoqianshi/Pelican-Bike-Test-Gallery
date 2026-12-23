@@ -1,0 +1,82 @@
+{
+  "id": "case-01",
+  "folder": "case-01_20261216_01",
+  "session_id": "6b228893afa9ea4380b06549",
+  "model": {
+    "display_name": "DeepSeek-V4.1-Flash-1214",
+    "config_name": "deepseek-v4.1-flash-1214",
+    "source": "Trae 本地模型选择记录（原始会话日志已不可用）",
+    "confidence": "中（本地会话选择记录；缺少同期日志交叉验证）"
+  },
+  "date_label": "2026.12.16",
+  "time_label": "21:00—21:18",
+  "accent": "#0F6B62",
+  "prompt": null,
+  "prompt_note": "12 月 16 日会话日志不在本机现存 logs 目录中，未记录原始提示词。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican-cycling.svg",
+      "stored_path": "cases/case-01_20261216_01/artifacts/pelican-cycling.svg",
+      "size": 53224,
+      "mtime": "2026-12-16 21:00:03",
+      "sha256": "6b5cc0d49074e0e94125c1526e2e45b5e1efd9c7a689b85227fcf5bc44b953fb",
+      "viewBox": "0 0 960 600",
+      "title": "鹈鹕骑自行车 · 5 秒循环动画",
+      "desc": "固定镜头，一只侧身面向右侧的鹈鹕骑着复古自行车，双脚交替踩踏，前后车轮同步转动，海滨背景以视差方式滚动。所有动画每 5 秒回到同一帧。",
+      "animate_count": 25,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican-cycling.mp4",
+      "stored_path": "cases/case-01_20261216_01/artifacts/pelican-cycling.mp4",
+      "size": 1821978,
+      "mtime": "2026-12-16 21:18:09",
+      "sha256": "e71141adc40234b8cda7eb9088c6e42d0394f7a1b113161ce46ae586075d2a0b",
+      "duration": "00:00:05.00",
+      "width": 960,
+      "height": 600,
+      "fps": 60.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-01_20261216_01/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [
+    {
+      "filename": "build.js",
+      "stored_path": "cases/case-01_20261216_01/source/build.js",
+      "size": 30443,
+      "mtime": "2026-12-16 20:59:43",
+      "note": "SVG 生成脚本（本地临时目录 补充检索）"
+    },
+    {
+      "filename": "export_mp4.js",
+      "stored_path": "cases/case-01_20261216_01/source/export_mp4.js",
+      "size": 3461,
+      "mtime": "2026-12-16 21:17:36",
+      "note": "MP4 导出脚本（本地临时目录 补充检索）"
+    }
+  ],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-01_20261216_01/preview/poster.jpg",
+      "size": 65452,
+      "mtime": "2026-12-23 01:59:46",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    },
+    {
+      "filename": "original-frame-1.250s.png",
+      "stored_path": "cases/case-01_20261216_01/preview/original-frame-1.250s.png",
+      "size": 178204,
+      "mtime": "2026-12-16 21:00:34",
+      "note": "原工作目录中的 SVG 渲染检查帧"
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "早期会话（12 月 16 日）的模型归属来自 Trae 本地模型选择记录，缺少同期日志，置信度标为中。"
+  ]
+}

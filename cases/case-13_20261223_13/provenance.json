@@ -1,0 +1,96 @@
+{
+  "id": "case-13",
+  "folder": "case-13_20261223_13",
+  "session_id": "6b2b778e98c34710f69b6520",
+  "model": {
+    "display_name": "Kimi-K3.1-Pro",
+    "config_name": "kimi-k3.1-pro",
+    "source": "renderer 日志 chat_model=kimi-k3.1-pro + MetadataHandler model_info（display_model_name = Kimi-K3.1-Pro）+ 本地模型选择记录",
+    "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+  },
+  "date_label": "2026.12.23",
+  "time_label": "15:29—15:39",
+  "accent": "#7C6428",
+  "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。",
+  "prompt_note": "从 MetadataHandler 会话元数据提取。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican-bicycle.svg",
+      "stored_path": "cases/case-13_20261223_13/artifacts/pelican-bicycle.svg",
+      "size": 12580,
+      "mtime": "2026-12-23 15:29:30",
+      "sha256": "4f3958c18ef9d37a362249d2eb250b7f3cafca0c81b901316eaf847c2f594b55",
+      "viewBox": "0 0 1200 720",
+      "title": "鹈鹕骑自行车",
+      "desc": "一只侧身鹈鹕在固定镜头中骑自行车，双脚交替踩踏，车轮与踏板同步转动，五秒无缝循环。",
+      "animate_count": 10,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican-bicycle.mp4",
+      "stored_path": "cases/case-13_20261223_13/artifacts/pelican-bicycle.mp4",
+      "size": 571813,
+      "mtime": "2026-12-23 15:39:35",
+      "sha256": "0d2e36893a878343cf5c7fe992c512e0e2816208e6abeafd0681cb6a38b2dc66",
+      "duration": "00:00:05.00",
+      "width": 1200,
+      "height": 720,
+      "fps": 30.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-13_20261223_13/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [
+    {
+      "filename": "verify_pelican_20261223.py",
+      "stored_path": "cases/case-13_20261223_13/source/verify_pelican_20261223.py",
+      "size": 1162,
+      "mtime": "2026-12-23 15:35:37",
+      "note": "SVG 首尾帧一致性校验脚本（本地临时目录 补充检索）"
+    },
+    {
+      "filename": "export_pelican_frames_20261223.py",
+      "stored_path": "cases/case-13_20261223_13/source/export_pelican_frames_20261223.py",
+      "size": 1058,
+      "mtime": "2026-12-23 15:38:25",
+      "note": "MP4 逐帧截图导出脚本（本地临时目录 补充检索）"
+    }
+  ],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-13_20261223_13/preview/poster.jpg",
+      "size": 44596,
+      "mtime": "2026-12-23 15:50:28",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    },
+    {
+      "filename": "original-frame-0s.png",
+      "stored_path": "cases/case-13_20261223_13/preview/original-frame-0s.png",
+      "size": 91372,
+      "mtime": "2026-12-23 15:35:55",
+      "note": "原工作目录中的 SVG 0s 校验帧"
+    },
+    {
+      "filename": "original-frame-1.25s.png",
+      "stored_path": "cases/case-13_20261223_13/preview/original-frame-1.25s.png",
+      "size": 90566,
+      "mtime": "2026-12-23 15:35:55",
+      "note": "原工作目录中的 SVG 1.25s 校验帧"
+    },
+    {
+      "filename": "original-frame-5s.png",
+      "stored_path": "cases/case-13_20261223_13/preview/original-frame-5s.png",
+      "size": 91372,
+      "mtime": "2026-12-23 15:35:55",
+      "note": "原工作目录中的 SVG 5s 校验帧（用于确认首尾帧一致）"
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "本地临时目录 的校验与导出脚本为临时共享路径，归属依据 renderer 日志中本会话的写入记录与文件时间。"
+  ]
+}

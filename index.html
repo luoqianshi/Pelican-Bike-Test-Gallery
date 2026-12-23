@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鹈鹕骑自行车 · 模型产物档案</title>
+<meta name="description" content="本地模型测试产物画廊：鹈鹕骑自行车 SVG / MP4 模型产物档案">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<style>
+  :root {
+    --paper: #f2ecdd;
+    --paper-2: #fbf7ec;
+    --paper-3: #e9e0cd;
+    --ink: #142b2b;
+    --ink-soft: #3f5854;
+    --line: rgba(20, 43, 43, 0.2);
+    --line-strong: rgba(20, 43, 43, 0.55);
+    --orange: #e65a2b;
+    --orange-deep: #b93c17;
+    --teal: #0f6b62;
+    --yellow: #e2b34b;
+    --shadow: 10px 10px 0 rgba(20, 43, 43, 0.14);
+    --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+    --sans: "Avenir Next", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    --mono: "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas, "Courier New", monospace;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    color: var(--ink);
+    background:
+      radial-gradient(1100px 520px at 85% -10%, rgba(230, 90, 43, 0.12), transparent 65%),
+      radial-gradient(900px 500px at -10% 35%, rgba(15, 107, 98, 0.1), transparent 65%),
+      var(--paper);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection { background: var(--orange); color: var(--paper-2); }
+
+  a { color: inherit; }
+
+  button { font: inherit; color: inherit; }
+
+  .grain {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    pointer-events: none;
+    opacity: 0.22;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  }
+
+  .wrap {
+    width: min(1480px, 100%);
+    margin: 0 auto;
+    padding-left: clamp(18px, 4vw, 64px);
+    padding-right: clamp(18px, 4vw, 64px);
+  }
+
+  /* ---------- top bar ---------- */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: rgba(242, 236, 221, 0.88);
+    backdrop-filter: blur(14px);
+    border-bottom: 1.5px solid var(--ink);
+  }
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    height: 58px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .brand-mark {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: var(--orange);
+    box-shadow: inset 0 0 0 3px var(--paper), 0 0 0 1.5px var(--ink);
+    flex: 0 0 auto;
+  }
+  .brand span { color: var(--ink-soft); letter-spacing: 0.04em; }
+  .topnav { display: flex; align-items: center; gap: 24px; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; }
+  .topnav a { text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px; }
+  .topnav a:hover { border-color: var(--orange); color: var(--orange-deep); }
+
+  /* ---------- hero ---------- */
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(340px, 0.92fr);
+    gap: clamp(28px, 5vw, 84px);
+    align-items: center;
+    padding-top: clamp(48px, 7vw, 96px);
+    padding-bottom: clamp(46px, 6vw, 86px);
+    border-bottom: 2px solid var(--ink);
+    position: relative;
+  }
+  .hero-copy { position: relative; z-index: 2; }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 22px;
+  }
+  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); animation: pulse 2.6s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.62); opacity: 0.55; } }
+
+  h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: clamp(4.2rem, 10.6vw, 10.4rem);
+    line-height: 0.84;
+    letter-spacing: -0.055em;
+    text-wrap: balance;
+  }
+  h1 .line { display: block; }
+  h1 .line:nth-child(2) { padding-left: 0.36em; color: var(--ink); }
+  h1 .line:nth-child(2) em { font-style: normal; color: var(--orange); position: relative; display: inline-block; }
+  h1 .line:nth-child(2) em::after {
+    content: "";
+    position: absolute;
+    left: 0.02em; right: 0.02em; bottom: 0.045em;
+    height: 0.075em;
+    background: var(--yellow);
+    z-index: -1;
+    transform: rotate(-1.2deg);
+  }
+  .hero-en {
+    margin-top: clamp(24px, 3vw, 36px);
+    padding-top: 12px;
+    border-top: 1.5px solid var(--ink);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: clamp(0.66rem, 1vw, 0.8rem);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .hero-en strong { color: var(--ink); font-weight: 700; }
+  .lede {
+    max-width: 43em;
+    margin: 26px 0 0;
+    font-size: clamp(0.98rem, 1.35vw, 1.12rem);
+    color: var(--ink-soft);
+    line-height: 1.85;
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 22px;
+    border: 1.5px solid var(--ink);
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    letter-spacing: 0.06em;
+    background: var(--paper-2);
+    box-shadow: 4px 4px 0 var(--ink);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, color 0.18s ease;
+  }
+  .btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+  .btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+  .btn.primary { background: var(--ink); color: var(--paper-2); box-shadow: 4px 4px 0 var(--orange); }
+  .btn.primary:hover { box-shadow: 6px 6px 0 var(--orange); background: #1d3b3a; }
+  .btn.ghost { background: transparent; }
+
+  .hero-prompt {
+    max-width: 43em;
+    margin: 26px 0 0;
+    padding: 12px 16px 13px;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--orange);
+    background: rgba(251, 247, 236, 0.72);
+    font-family: var(--serif);
+    font-size: clamp(0.88rem, 1.12vw, 1rem);
+    line-height: 1.8;
+    color: var(--ink);
+  }
+  .hero-prompt .kp-label { display: block; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 4px; }
+
+  .hero-art {
+    position: relative;
+    background: var(--paper-2);
+    border: 1.5px solid var(--ink);
+    box-shadow: 12px 12px 0 var(--ink);
+    padding: 18px 18px 16px;
+    transform: rotate(1.1deg);
+    transition: transform 0.4s cubic-bezier(.2,.8,.2,1);
+  }
+  .hero-art:hover { transform: rotate(0deg); }
+  .specimen-tag {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: 0.63rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink-soft);
+  }
+  .specimen-tag strong { color: var(--ink); }
+  .hero-svg { display: block; width: 100%; height: auto; margin-top: 8px; }
+  .hero-art .stamp {
+    position: absolute;
+    right: -20px;
+    bottom: -26px;
+    width: 116px;
+    height: 116px;
+    border-radius: 50%;
+    border: 1.5px solid var(--ink);
+    background: var(--yellow);
+    display: grid;
+    place-content: center;
+    text-align: center;
+    font-family: var(--mono);
+    font-size: 0.56rem;
+    line-height: 1.5;
+    letter-spacing: 0.08em;
+    transform: rotate(-9deg);
+    box-shadow: 4px 4px 0 rgba(20, 43, 43, 0.18);
+  }
+  .hero-art .stamp strong { font-family: var(--serif); font-size: 1rem; letter-spacing: 0.02em; }
+
+  /* hero illustration animation */
+  .wheel-spin { animation: spin 5.2s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .float-soft { animation: floatSoft 4.8s ease-in-out infinite; }
+  @keyframes floatSoft { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+
+  /* ---------- stats ---------- */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-bottom: 2px solid var(--ink);
+  }
+  .stat {
+    padding: 26px 18px 24px;
+    border-right: 1px solid var(--line-strong);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .stat:first-child { padding-left: 0; }
+  .stat:last-child { border-right: 0; }
+  .stat .num {
+    font-family: var(--serif);
+    font-size: clamp(2.8rem, 5.4vw, 4.9rem);
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+  }
+  .stat .label {
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  /* ---------- gallery header & filters ---------- */
+  .gallery-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 22px;
+    padding: clamp(44px, 6vw, 76px) 0 24px;
+    border-bottom: 1.5px solid var(--ink);
+    margin-bottom: 28px;
+  }
+  .section-kicker {
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--orange-deep);
+    margin-bottom: 8px;
+  }
+  .section-title {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(2.4rem, 4.6vw, 4rem);
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    line-height: 0.95;
+  }
+  .controls { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+  .filter {
+    border: 1.5px solid var(--ink);
+    background: transparent;
+    padding: 8px 14px;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.16s ease, color 0.16s ease, transform 0.16s ease;
+  }
+  .filter span { font-size: 0.62rem; opacity: 0.7; }
+  .filter:hover { background: var(--paper-2); transform: translateY(-1px); }
+  .filter.is-active { background: var(--ink); color: var(--paper-2); }
+  .filter.is-active span { opacity: 0.9; }
+  .visible-count { font-family: var(--mono); font-size: 0.68rem; color: var(--ink-soft); letter-spacing: 0.06em; }
+
+  /* ---------- case cards ---------- */
+  .gallery { display: flex; flex-direction: column; gap: 26px; }
+  .case-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 310px minmax(0, 1fr);
+    background: var(--paper-2);
+    border: 1.5px solid var(--ink);
+    border-top: 7px solid var(--accent, var(--teal));
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(18px);
+    animation: rise 0.62s cubic-bezier(.2,.75,.25,1) forwards;
+    animation-delay: calc(var(--i, 0) * 65ms);
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+  }
+  .case-card:hover { transform: translate(-2px, -2px); box-shadow: 12px 12px 0 rgba(20, 43, 43, 0.17); }
+  .case-card.is-hidden { display: none; }
+  @keyframes rise { to { opacity: 1; transform: translateY(0); } }
+
+  .case-rail {
+    padding: 24px 22px 22px;
+    border-right: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background:
+      linear-gradient(180deg, color-mix(in srgb, var(--accent, var(--teal)) 9%, transparent), transparent 42%);
+  }
+  .case-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .case-index {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: 3.1rem;
+    line-height: 0.8;
+    letter-spacing: -0.04em;
+    color: var(--accent, var(--teal));
+  }
+  .case-index small { font-family: var(--mono); font-size: 0.64rem; font-weight: 400; color: var(--ink-soft); letter-spacing: 0.04em; margin-left: 4px; }
+  .case-date { font-family: var(--mono); font-size: 0.66rem; color: var(--ink-soft); letter-spacing: 0.03em; text-align: right; line-height: 1.5; }
+  .model-name {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: clamp(1.65rem, 2.35vw, 2.15rem);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    overflow-wrap: anywhere;
+  }
+  .model-config {
+    display: inline-flex;
+    align-self: flex-start;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--mono);
+    font-size: 0.64rem;
+    padding: 4px 8px;
+    border: 1px solid var(--line-strong);
+    background: var(--paper);
+    color: var(--ink-soft);
+    overflow-wrap: anywhere;
+  }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+  .badge {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.06em;
+    padding: 4px 8px;
+    border: 1px solid var(--ink);
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+  }
+  .badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+  .badge.ok { background: rgba(15, 107, 98, 0.1); color: #0c5c54; }
+  .badge.no { background: rgba(20, 43, 43, 0.08); color: var(--ink-soft); border-style: dashed; }
+
+  .prompt-box {
+    margin: 0;
+    padding: 10px 12px;
+    border-left: 3px solid var(--accent, var(--teal));
+    background: rgba(20, 43, 43, 0.035);
+    font-size: 0.76rem;
+    line-height: 1.65;
+    color: var(--ink-soft);
+  }
+  .prompt-box .p-label { display: block; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 3px; }
+  .prompt-box.is-muted { font-style: italic; opacity: 0.82; }
+
+  .prov { margin-top: auto; border-top: 1px solid var(--line); padding-top: 11px; }
+  .prov summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.06em;
+    color: var(--ink-soft);
+    user-select: none;
+  }
+  .prov summary::-webkit-details-marker { display: none; }
+  .prov summary::after { content: "+"; font-size: 1rem; line-height: 1; color: var(--ink); }
+  .prov[open] summary::after { content: "−"; }
+  .prov summary:hover { color: var(--orange-deep); }
+  .prov-body { margin-top: 12px; display: grid; gap: 9px; }
+  .prov-row { display: grid; gap: 2px; }
+  .prov-row dt { font-family: var(--mono); font-size: 0.56rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); }
+  .prov-row dd { margin: 0; font-size: 0.69rem; line-height: 1.6; overflow-wrap: anywhere; color: var(--ink); }
+  .prov-row code, .code {
+    font-family: var(--mono);
+    font-size: 0.64rem;
+    background: rgba(20, 43, 43, 0.06);
+    padding: 1px 4px;
+    overflow-wrap: anywhere;
+    word-break: break-all;
+  }
+  .prov-list { margin: 0; padding-left: 15px; display: grid; gap: 4px; }
+  .prov-list li { overflow-wrap: anywhere; }
+  .prov-list a { text-decoration-thickness: 1px; text-underline-offset: 2px; }
+
+  /* ---------- media panels ---------- */
+  .case-media {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--line);
+    min-width: 0;
+  }
+  .media-panel {
+    margin: 0;
+    padding: 18px 18px 14px;
+    background: var(--paper-2);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+  }
+  .panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px; font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.06em; }
+  .panel-label { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; text-transform: uppercase; }
+  .panel-label .pip { width: 7px; height: 7px; border-radius: 50%; background: var(--accent, var(--teal)); }
+  .panel-label.muted .pip { background: transparent; border: 1.5px dashed var(--ink-soft); }
+  .panel-meta { color: var(--ink-soft); }
+
+  .media-frame {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    width: 100%;
+    border: 1px solid var(--line-strong);
+    background-color: #e7dfcd;
+    background-image: radial-gradient(rgba(20, 43, 43, 0.13) 0.7px, transparent 0.7px);
+    background-size: 10px 10px;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    cursor: default;
+  }
+  button.media-frame { cursor: zoom-in; }
+  .media-frame object, .media-frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
+  }
+  .video-frame { background: #0d1b1b; cursor: default; }
+  .video-frame video { display: block; width: 100%; height: 100%; object-fit: contain; background: #0d1b1b; }
+  .zoom-hint {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    font-family: var(--mono);
+    font-size: 0.58rem;
+    letter-spacing: 0.05em;
+    background: var(--ink);
+    color: var(--paper-2);
+    padding: 4px 7px;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.18s ease, transform 0.18s ease;
+  }
+  button.media-frame:hover .zoom-hint, button.media-frame:focus-visible .zoom-hint { opacity: 1; transform: translateY(0); }
+  button.media-frame:hover { border-color: var(--accent, var(--teal)); }
+  button.media-frame:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+
+  .svg-missing {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+    padding: 18px;
+    background:
+      repeating-linear-gradient(-45deg, rgba(20, 43, 43, 0.045) 0 8px, transparent 8px 16px),
+      var(--paper-3);
+    border: 1px dashed var(--line-strong);
+  }
+  .svg-missing strong { font-family: var(--serif); font-weight: 900; font-size: clamp(1.6rem, 2.6vw, 2.4rem); letter-spacing: -0.03em; color: var(--ink-soft); line-height: 1; }
+  .svg-missing span { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); max-width: 26em; line-height: 1.6; }
+  .svg-missing .cross { width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--ink-soft); display: grid; place-items: center; font-family: var(--mono); font-size: 0.8rem; }
+
+  .panel-foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 6px 12px;
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .panel-foot a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 3px; white-space: nowrap; }
+  .panel-foot a:hover { color: var(--orange-deep); }
+
+  footer {
+    padding: 26px 0 34px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px 24px;
+    font-family: var(--mono);
+    font-size: 0.64rem;
+    letter-spacing: 0.04em;
+    color: var(--ink-soft);
+  }
+  footer a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+  /* ---------- modal ---------- */
+  dialog#zoom-dialog {
+    width: min(1120px, 92vw);
+    max-height: 92vh;
+    padding: 0;
+    border: 2px solid var(--ink);
+    background: var(--paper-2);
+    color: var(--ink);
+    box-shadow: 14px 14px 0 var(--ink);
+    overflow: hidden;
+  }
+  dialog#zoom-dialog::backdrop { background: rgba(13, 27, 27, 0.74); backdrop-filter: blur(3px); }
+  .modal-head { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 13px 16px; border-bottom: 1px solid var(--line); background: var(--paper); }
+  .modal-title { font-family: var(--serif); font-weight: 900; font-size: 1.2rem; letter-spacing: -0.02em; line-height: 1.2; }
+  .modal-sub { font-family: var(--mono); font-size: 0.62rem; color: var(--ink-soft); margin-left: 8px; }
+  .modal-close { border: 1.5px solid var(--ink); background: var(--paper-2); width: 34px; height: 34px; display: grid; place-items: center; cursor: pointer; font-family: var(--mono); font-size: 0.9rem; flex: 0 0 auto; }
+  .modal-close:hover { background: var(--ink); color: var(--paper-2); }
+  .modal-stage {
+    height: min(70vh, 680px);
+    display: grid;
+    place-items: center;
+    padding: 18px;
+    background-color: #e7dfcd;
+    background-image: radial-gradient(rgba(20, 43, 43, 0.13) 0.7px, transparent 0.7px);
+    background-size: 12px 12px;
+  }
+  .modal-stage object, .modal-stage img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .modal-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; border-top: 1px solid var(--line); font-family: var(--mono); font-size: 0.64rem; color: var(--ink-soft); }
+  .modal-foot a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+  @media (max-width: 1120px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-art { max-width: 620px; }
+    .case-card { grid-template-columns: 1fr; }
+    .case-rail { border-right: 0; border-bottom: 1px solid var(--line); }
+    .prov { margin-top: 4px; }
+  }
+
+  @media (max-width: 820px) {
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stat { padding: 18px 14px; border-bottom: 1px solid var(--line); }
+    .stat:nth-child(2n) { border-right: 0; }
+    .stat:first-child { padding-left: 14px; }
+    .stat:last-child { grid-column: 1 / -1; border-bottom: 0; }
+    .controls { align-items: flex-start; }
+    .filters { justify-content: flex-start; }
+    .topnav { display: none; }
+  }
+
+  @media (max-width: 700px) {
+    .case-media { grid-template-columns: 1fr; }
+    .hero-art .stamp { width: 92px; height: 92px; right: -10px; bottom: -18px; font-size: 0.48rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+    .case-card { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top"><span class="brand-mark"></span>PELICAN TEST ARCHIVE <span>· 本地模型产物清点</span></a>
+    <nav class="topnav" aria-label="页面导航">
+      <a href="#gallery">逐条对照</a>
+      <a href="data/cases.json" target="_blank" rel="noopener">数据清单 JSON ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> LOCAL TEST SPECIMENS · 2026.12 · TRAE CN</div>
+        <h1 id="hero-title">
+          <span class="line">鹈鹕</span>
+          <span class="line"><em>骑</em>自行车</span>
+        </h1>
+        <div class="hero-en">
+          <span><strong>PELICAN ON A BICYCLE</strong></span>
+          <span>13 CASES / 13 MODELS / 26 ARTIFACTS</span>
+        </div>
+        <p class="lede">把散落的模型测试产物收拢成一册可翻阅的标本档案：13 条用例、13 个模型、13 份 SVG、13 段 MP4。每一份都保留文件时间、规格与 SHA-256 哈希；SVG 直接展示，MP4 可直接播放。</p>
+        <blockquote class="hero-prompt">
+          <span class="kp-label">关键提示词 / BENCHMARK PROMPT</span>
+          用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。
+        </blockquote>
+        <div class="hero-actions">
+          <a class="btn primary" href="#gallery">开始翻阅 ↓</a>
+          <a class="btn ghost" href="data/cases.json" target="_blank" rel="noopener">数据清单 JSON ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="specimen-tag"><strong>FIG. 00</strong><span>测试标本 · 示意线稿（非用例产物）</span></div>
+        <svg class="hero-svg" viewBox="0 0 520 360" xmlns="http://www.w3.org/2000/svg" role="img">
+          <defs>
+            <pattern id="hero-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+              <circle cx="1.5" cy="1.5" r="1" fill="#142b2b" opacity="0.14"/>
+            </pattern>
+          </defs>
+          <rect x="18" y="18" width="484" height="324" fill="url(#hero-dots)" opacity="0.8"/>
+          <circle cx="382" cy="104" r="72" fill="#e2b34b" opacity="0.85"/>
+          <path d="M38 300 H482" stroke="#142b2b" stroke-width="2.5" stroke-dasharray="2 9" stroke-linecap="round"/>
+          <path d="M60 300 C130 288 180 288 230 296" stroke="#0f6b62" stroke-width="3" fill="none" opacity="0.35" stroke-linecap="round"/>
+          <path d="M330 296 C380 288 430 288 466 298" stroke="#0f6b62" stroke-width="3" fill="none" opacity="0.35" stroke-linecap="round"/>
+
+          <!-- wheels -->
+          <g transform="translate(148 262)">
+            <g class="wheel-spin">
+              <circle r="58" fill="#fbf7ec" stroke="#142b2b" stroke-width="7"/>
+              <circle r="46" fill="none" stroke="#0f6b62" stroke-width="2.5"/>
+              <g stroke="#142b2b" stroke-width="2.2" stroke-linecap="round">
+                <path d="M0 -46 V46"/><path d="M-46 0 H46"/><path d="M-32.5 -32.5 L32.5 32.5"/><path d="M32.5 -32.5 L-32.5 32.5"/>
+              </g>
+              <circle r="6" fill="#e65a2b" stroke="#142b2b" stroke-width="2"/>
+            </g>
+          </g>
+          <g transform="translate(346 262)">
+            <g class="wheel-spin" style="animation-delay:-1.8s">
+              <circle r="58" fill="#fbf7ec" stroke="#142b2b" stroke-width="7"/>
+              <circle r="46" fill="none" stroke="#0f6b62" stroke-width="2.5"/>
+              <g stroke="#142b2b" stroke-width="2.2" stroke-linecap="round">
+                <path d="M0 -46 V46"/><path d="M-46 0 H46"/><path d="M-32.5 -32.5 L32.5 32.5"/><path d="M32.5 -32.5 L-32.5 32.5"/>
+              </g>
+              <circle r="6" fill="#e65a2b" stroke="#142b2b" stroke-width="2"/>
+            </g>
+          </g>
+
+          <!-- bike frame -->
+          <g fill="none" stroke="#0f6b62" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M148 262 L228 170 L270 262 Z"/>
+            <path d="M228 170 L346 262"/>
+            <path d="M270 262 L306 168 L346 262"/>
+            <path d="M228 170 L294 164"/>
+            <path d="M306 168 L300 138 L330 128"/>
+          </g>
+          <path d="M214 164 H252" stroke="#142b2b" stroke-width="9" stroke-linecap="round"/>
+          <circle cx="270" cy="262" r="10" fill="#e65a2b" stroke="#142b2b" stroke-width="3"/>
+          <path d="M270 262 L288 280" stroke="#142b2b" stroke-width="4" stroke-linecap="round"/>
+          <path d="M270 262 L250 246" stroke="#142b2b" stroke-width="4" stroke-linecap="round"/>
+
+          <!-- pelican -->
+          <g class="float-soft">
+            <path d="M226 164 L212 226 L236 248" fill="none" stroke="#e65a2b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M246 162 L268 216 L286 230" fill="none" stroke="#e65a2b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+            <path d="M198 148 C174 128 188 86 232 86 C258 86 276 100 282 118 C286 132 276 148 254 154 C238 160 214 160 198 148 Z" fill="#fbf7ec" stroke="#142b2b" stroke-width="4.5"/>
+            <path d="M262 122 C286 96 288 68 310 58 C326 51 344 60 342 76 C340 92 322 98 312 112 C302 126 286 142 270 146" fill="#fbf7ec" stroke="#142b2b" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="326" cy="68" r="21" fill="#fbf7ec" stroke="#142b2b" stroke-width="4.5"/>
+            <path d="M342 58 L432 78 L346 88 Z" fill="#e65a2b" stroke="#142b2b" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M347 88 C376 116 414 104 432 78 C400 86 368 86 347 88 Z" fill="#e2b34b" stroke="#142b2b" stroke-width="4" stroke-linejoin="round"/>
+            <circle cx="334" cy="63" r="3.6" fill="#142b2b"/>
+            <circle cx="333" cy="62" r="1.2" fill="#fbf7ec"/>
+            <path d="M212 120 C236 108 260 116 270 132 C254 142 230 144 212 134 Z" fill="#dce6df" stroke="#142b2b" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M192 136 L162 126 L174 150 Z" fill="#fbf7ec" stroke="#142b2b" stroke-width="3.5" stroke-linejoin="round"/>
+          </g>
+
+          <!-- annotation ticks -->
+          <g font-family="Consolas, monospace" font-size="9" fill="#3f5854" letter-spacing="1.5">
+            <path d="M64 42 H98" stroke="#142b2b" stroke-width="1.2"/><text x="104" y="45">FIXED CAMERA</text>
+            <path d="M64 54 H86" stroke="#142b2b" stroke-width="1.2"/><text x="92" y="57">5.0 SEC LOOP</text>
+            <text x="52" y="334">FIG. 00 / NOT AN ARTIFACT</text>
+          </g>
+        </svg>
+        <div class="stamp">LOCAL ARCHIVE<br><strong>2026.12.23</strong>OFFLINE / READY</div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="清点概览">
+      <div class="stat"><span class="num">13</span><span class="label">用例 / CASES</span></div>
+      <div class="stat"><span class="num">13</span><span class="label">模型 / MODELS</span></div>
+      <div class="stat"><span class="num">13</span><span class="label">SVG 产物</span></div>
+      <div class="stat"><span class="num">13</span><span class="label">MP4 产物</span></div>
+    </section>
+
+    <section id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-head">
+        <div>
+          <div class="section-kicker">01 — SPECIMENS / 逐条对照</div>
+          <h2 class="section-title" id="gallery-title">十三条用例，十三种骑法</h2>
+        </div>
+        <div class="controls">
+          <div class="filters" role="group" aria-label="筛选用例">
+            <button class="filter is-active" type="button" data-filter="all">全部 <span>13</span></button>
+            <button class="filter" type="button" data-filter="has-svg">含 SVG <span>13</span></button>
+            <button class="filter" type="button" data-filter="missing-svg">无 SVG <span>0</span></button>
+          </div>
+          <div class="visible-count" id="visible-count" aria-live="polite">显示 13 / 13 条</div>
+        </div>
+      </div>
+      <div class="gallery" id="gallery-list"></div>
+    </section>
+  </div>
+
+</main>
+
+<footer class="wrap">
+  <div>鹈鹕骑自行车 · 模型产物档案 / Pelican on a Bicycle — Local Test Archive</div>
+  <div>生成时间：<span id="generated-at"></span> · <a href="data/cases.json" target="_blank" rel="noopener">查看数据清单 JSON</a></div>
+</footer>
+
+<dialog id="zoom-dialog" aria-labelledby="modal-title">
+  <div class="modal-head">
+    <div><span class="modal-title" id="modal-title"></span><span class="modal-sub" id="modal-sub"></span></div>
+    <button class="modal-close" type="button" id="modal-close" aria-label="关闭预览">✕</button>
+  </div>
+  <div class="modal-stage" id="modal-stage"></div>
+  <div class="modal-foot">
+    <span id="modal-meta"></span>
+    <a id="modal-link" href="#" target="_blank" rel="noopener">在新标签页打开原始 SVG ↗</a>
+  </div>
+</dialog>
+
+<script id="gallery-data" type="application/json">{"meta":{"title":"鹈鹕骑自行车 · 模型产物档案","subtitle":"Pelican on a Bicycle — Local Model Test Archive","generated_at":"2026-12-23 16:10:04","case_count":13,"model_count":13,"svg_count":13,"mp4_count":13,"artifact_count":26,"unique_hash_count":26,"duplicate_groups":[]},"cases":[{"id":"case-01","folder":"case-01_20261216_01","session_id":"6b228893afa9ea4380b06549","model":{"display_name":"DeepSeek-V4.1-Flash-1214","config_name":"deepseek-v4.1-flash-1214","source":"Trae 本地模型选择记录（原始会话日志已不可用）","confidence":"中（本地会话选择记录；缺少同期日志交叉验证）"},"date_label":"2026.12.16","time_label":"21:00—21:18","accent":"#0F6B62","prompt":null,"prompt_note":"12 月 16 日会话日志不在本机现存 logs 目录中，未记录原始提示词。","artifacts":{"svg":{"filename":"pelican-cycling.svg","stored_path":"cases/case-01_20261216_01/artifacts/pelican-cycling.svg","size":53224,"mtime":"2026-12-16 21:00:03","sha256":"6b5cc0d49074e0e94125c1526e2e45b5e1efd9c7a689b85227fcf5bc44b953fb","viewBox":"0 0 960 600","title":"鹈鹕骑自行车 · 5 秒循环动画","desc":"固定镜头，一只侧身面向右侧的鹈鹕骑着复古自行车，双脚交替踩踏，前后车轮同步转动，海滨背景以视差方式滚动。所有动画每 5 秒回到同一帧。","animate_count":25,"has_script":false},"mp4":{"filename":"pelican-cycling.mp4","stored_path":"cases/case-01_20261216_01/artifacts/pelican-cycling.mp4","size":1821978,"mtime":"2026-12-16 21:18:09","sha256":"e71141adc40234b8cda7eb9088c6e42d0394f7a1b113161ce46ae586075d2a0b","duration":"00:00:05.00","width":960,"height":600,"fps":60.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-01_20261216_01/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"build.js","stored_path":"cases/case-01_20261216_01/source/build.js","size":30443,"mtime":"2026-12-16 20:59:43","note":"SVG 生成脚本（本地临时目录 补充检索）"},{"filename":"export_mp4.js","stored_path":"cases/case-01_20261216_01/source/export_mp4.js","size":3461,"mtime":"2026-12-16 21:17:36","note":"MP4 导出脚本（本地临时目录 补充检索）"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-01_20261216_01/preview/poster.jpg","size":65452,"mtime":"2026-12-23 01:59:46","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true},{"filename":"original-frame-1.250s.png","stored_path":"cases/case-01_20261216_01/preview/original-frame-1.250s.png","size":178204,"mtime":"2026-12-16 21:00:34","note":"原工作目录中的 SVG 渲染检查帧"}],"duplicate_of":null,"notes":["早期会话（12 月 16 日）的模型归属来自 Trae 本地模型选择记录，缺少同期日志，置信度标为中。"]},{"id":"case-02","folder":"case-02_20261216_02","session_id":"6b2288a6afa9ea4380b06556","model":{"display_name":"Seed-2.2-Turbo","config_name":"doubao-seed-2.2-turbo","source":"Trae 本地模型选择记录（display_name = Seed-2.2-Turbo）","confidence":"中（本地会话选择记录；缺少同期日志交叉验证）"},"date_label":"2026.12.16","time_label":"21:19","accent":"#C24B2A","prompt":null,"prompt_note":"12 月 16 日会话日志不在本机现存 logs 目录中，未记录原始提示词。","artifacts":{"svg":{"filename":"pelican-bicycle.svg","stored_path":"cases/case-02_20261216_02/artifacts/pelican-bicycle.svg","size":32158,"mtime":"2026-12-16 21:19:15","sha256":"e1841d0c58c537701b47820a297d412fa6991f25a9aeecf06858c64fd1646a0d","viewBox":"0 0 800 520","title":"鹈鹕骑自行车 · 5 秒循环","desc":null,"animate_count":33,"has_script":false},"mp4":{"filename":"pelican-bicycle.mp4","stored_path":"cases/case-02_20261216_02/artifacts/pelican-bicycle.mp4","size":556894,"mtime":"2026-12-16 21:19:42","sha256":"b5c1309a729762eb5ba80415797da0fe3f5b9c3df3656b60649388b88970a4ef","duration":"00:00:05.00","width":1600,"height":1040,"fps":30.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-02_20261216_02/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"gen_pelican_svg.py","stored_path":"cases/case-02_20261216_02/source/gen_pelican_svg.py","size":13557,"mtime":"2026-12-16 21:19:03","note":"同目录 SVG 生成脚本"},{"filename":"export_mp4.py","stored_path":"cases/case-02_20261216_02/source/export_mp4.py","size":2298,"mtime":"2026-12-16 21:15:16","note":"MP4 导出脚本（本地临时目录 补充检索）"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-02_20261216_02/preview/poster.jpg","size":44552,"mtime":"2026-12-23 01:59:47","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true},{"filename":"original-export-check.png","stored_path":"cases/case-02_20261216_02/preview/original-export-check.png","size":353948,"mtime":"2026-12-16 21:19:53","note":"原工作目录中的导出检查帧"}],"duplicate_of":null,"notes":["显示名取本地模型列表映射的 display_name：Seed-2.2-Turbo；配置名 doubao-seed-2.2-turbo。"]},{"id":"case-03","folder":"case-03_20261216_03","session_id":"6b2295b7afa9ea4380b0666d","model":{"display_name":"Coze-2.2-Turbo","config_name":"Kuka-T","source":"Trae 本地模型选择记录（solo_agent = Kuka-T；display_name = Coze-2.2-Turbo）；12 月 21 日日志中该会话选中模型同为 Kuka-T","confidence":"较高（本地模型记录 + 后续日志一致）"},"date_label":"2026.12.16","time_label":"21:58—22:11","accent":"#2B4C7E","prompt":null,"prompt_note":"12 月 16 日会话日志不在本机现存 logs 目录中，未记录原始提示词。","artifacts":{"svg":{"filename":"pelican-bicycle.svg","stored_path":"cases/case-03_20261216_03/artifacts/pelican-bicycle.svg","size":38529,"mtime":"2026-12-16 21:58:37","sha256":"bc6fd9fd6e7a4fe7aa2917fa0c86aa838a7e78e5d60ae683c52b7091c5a77d59","viewBox":"0 0 1200 720","title":"鹈鹕骑自行车循环动画","desc":"一只白色鹈鹕侧身骑着深绿色自行车，双脚交替踩踏，脚踏、牙盘与车轮同步转动。五秒无缝循环，固定侧面镜头。","animate_count":16,"has_script":false},"mp4":{"filename":"pelican-bicycle.mp4","stored_path":"cases/case-03_20261216_03/artifacts/pelican-bicycle.mp4","size":1266683,"mtime":"2026-12-16 22:11:57","sha256":"190d6b4fa239e2dc3c32001d25416c55f0283fa427a63acc4d8b6a2b1114faf4","duration":"00:00:05.00","width":1200,"height":720,"fps":60.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-03_20261216_03/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"pelican_svg_gen.js","stored_path":"cases/case-03_20261216_03/source/pelican_svg_gen.js","size":14711,"mtime":"2026-12-16 21:58:19","note":"SVG 生成脚本（本地临时目录 补充检索）"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-03_20261216_03/preview/poster.jpg","size":49572,"mtime":"2026-12-23 01:59:47","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true},{"filename":"original-side-frame.png","stored_path":"cases/case-03_20261216_03/preview/original-side-frame.png","size":147414,"mtime":"2026-12-16 22:01:04","note":"原工作目录中的侧视检查截图"},{"filename":"original-mp4-check.png","stored_path":"cases/case-03_20261216_03/preview/original-mp4-check.png","size":280746,"mtime":"2026-12-16 22:12:44","note":"原工作目录中的 MP4 检查截图"}],"duplicate_of":null,"notes":["Kuka-T 为配置名，模型列表中显示名为 Coze-2.2-Turbo。"]},{"id":"case-04","folder":"case-04_20261222_01","session_id":"6b2a8a4998c34710f69b5f34","model":{"display_name":"Kimi-K3.2-Flash","config_name":"kimi-k3.2-flash","source":"renderer 日志 chat_model + MetadataHandler model_info（display_model_name = Kimi-K3.2-Flash）+ 本地模型选择记录","confidence":"高（运行日志、会话元数据、本地模型记录三方一致）"},"date_label":"2026.12.22","time_label":"22:39—23:01","accent":"#7B4B8E","prompt":"用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。","prompt_note":"从 MetadataHandler 会话元数据提取。","artifacts":{"svg":{"filename":"pelican_bicycle.svg","stored_path":"cases/case-04_20261222_01/artifacts/pelican_bicycle.svg","size":135340,"mtime":"2026-12-22 22:42:44","sha256":"7f4e3bf238c5e6dab7405a1e3c1e3b4d53e7425092ea882cb12ec98ed20db565","viewBox":"0 0 960 600","title":"鹈鹕侧身骑自行车 — 5 秒无缝循环动画","desc":"纯 SVG SMIL 动画：一只戴绿色围巾的白鹈鹕侧身骑着绿色自行车，双脚交替踩踏，曲柄、链条与车轮按传动比同步转动。镜头固定，无任何外部图片。","animate_count":31,"has_script":false},"mp4":{"filename":"pelican_bicycle.mp4","stored_path":"cases/case-04_20261222_01/artifacts/pelican_bicycle.mp4","size":2300276,"mtime":"2026-12-22 23:01:56","sha256":"b0b4b2600bd40f355995732dc515908685219c43e56b74da11b71283d78e02d7","duration":"00:00:05.00","width":1920,"height":1200,"fps":60.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-04_20261222_01/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"gen_svg.py","stored_path":"cases/case-04_20261222_01/source/gen_svg.py","size":32689,"mtime":"2026-12-22 22:42:37","note":"SVG 生成脚本（本地临时目录 补充检索）"},{"filename":"verify_svg.py","stored_path":"cases/case-04_20261222_01/source/verify_svg.py","size":6591,"mtime":"2026-12-22 22:40:46","note":"SVG 校验脚本"},{"filename":"export_mp4.py","stored_path":"cases/case-04_20261222_01/source/export_mp4.py","size":3532,"mtime":"2026-12-22 22:59:47","note":"MP4 导出脚本"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-04_20261222_01/preview/poster.jpg","size":45728,"mtime":"2026-12-23 01:59:47","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true},{"filename":"original-contact-sheet.png","stored_path":"cases/case-04_20261222_01/preview/original-contact-sheet.png","size":827813,"mtime":"2026-12-22 22:43:24","note":"原工作目录中的循环动画检查拼图"}],"duplicate_of":null,"notes":[]},{"id":"case-05","folder":"case-05_20261223_02","session_id":"6b2aa40298c34710f69b6093","model":{"display_name":"MiMo-V2.6-Pro","config_name":"mimo-v2.6-pro","source":"renderer 日志 chat_model + MetadataHandler model_info（display_model_name = MiMo-V2.6-Pro）+ 本地模型选择记录","confidence":"高（运行日志、会话元数据、本地模型记录三方一致）"},"date_label":"2026.12.23","time_label":"00:33—00:56","accent":"#B07A1E","prompt":"用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 MP4 视频文件","prompt_note":"从 MetadataHandler 会话元数据提取。","artifacts":{"svg":{"filename":"pelican-cycling.svg","stored_path":"cases/case-05_20261223_02/artifacts/pelican-cycling.svg","size":10960,"mtime":"2026-12-23 00:33:52","sha256":"584131f082f156ea0bd6839fc0ba73835af11409c090474781900a53f60fdc8d","viewBox":"0 0 800 500","title":"鹈鹕骑自行车 - 5 秒循环动画","desc":"侧身鹈鹕骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，纯 SVG 绘制，5 秒无缝循环。","animate_count":14,"has_script":false},"mp4":{"filename":"pelican-cycling.mp4","stored_path":"cases/case-05_20261223_02/artifacts/pelican-cycling.mp4","size":1494298,"mtime":"2026-12-23 00:56:10","sha256":"da323aefa6317f89baa8f82bf51f8daec10468593cd04360e63c5176bf4b1e9e","duration":"00:00:05.00","width":800,"height":500,"fps":30.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-05_20261223_02/preview/poster.jpg","poster_generated":true}},"sources":[],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-05_20261223_02/preview/poster.jpg","size":41409,"mtime":"2026-12-23 01:59:47","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true},{"filename":"original-svg-check.png","stored_path":"cases/case-05_20261223_02/preview/original-svg-check.png","size":75255,"mtime":"2026-12-23 00:35:27","note":"原工作目录中的 SVG 检查截图"}],"duplicate_of":null,"notes":["未发现独立保存的生成脚本；会话目录仅保留 SVG 与 MP4。"]},{"id":"case-06","folder":"case-06_20261223_03","session_id":"6b2aa43298c34710f69b60a3","model":{"display_name":"DeepSeek-V4-Pro","config_name":"DeepSeek-V4-Pro-Official","source":"renderer 日志 chat_model=DeepSeek-V4-Pro-Official + MetadataHandler model_info（display_model_name = DeepSeek-V4-Pro）+ 本地模型选择记录","confidence":"高（运行日志、会话元数据、本地模型记录三方一致）"},"date_label":"2026.12.23","time_label":"00:36—01:08","accent":"#3F6650","prompt":"用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。 → 安装 imageio-ffmpeg 并重新编码为 H.264 格式 → 导出SVG格式的鹈鹕骑自行车的动漫","prompt_note":"从 MetadataHandler 会话元数据提取。","artifacts":{"svg":{"filename":"pelican_bike.svg","stored_path":"cases/case-06_20261223_03/artifacts/pelican_bike.svg","size":11128,"mtime":"2026-12-23 15:30:52","sha256":"b8c508e33ef2f0b43f1ec0e2dfd8620fb8f8c67609817ca14b9ad70d8e4e0237","viewBox":"0 0 720 470","title":"Pelican riding a bicycle","desc":"5-second looping animation of a pelican pedaling a bicycle.","animate_count":11,"has_script":false},"mp4":{"filename":"pelican_bike.mp4","stored_path":"cases/case-06_20261223_03/artifacts/pelican_bike.mp4","size":735372,"mtime":"2026-12-23 01:08:41","sha256":"cd2afbd775feb0da6272cca76c6df5eae3c2c7ae5fba93c9c98bf9d040cc74fe","duration":"00:00:05.00","width":1440,"height":940,"fps":30.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-06_20261223_03/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"render_pelican.py","stored_path":"cases/case-06_20261223_03/source/render_pelican.py","size":8506,"mtime":"2026-12-23 01:08:25","note":"同目录 MP4 渲染脚本（Pillow 逐帧绘制 + OpenCV 写视频）"},{"filename":"export_svg.py","stored_path":"cases/case-06_20261223_03/source/export_svg.py","size":7311,"mtime":"2026-12-23 15:30:47","note":"同目录 SVG 导出脚本（离线采样腿部 IK，将角度写入 SMIL 关键帧；对应 15:30 补生成的 SVG）"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-06_20261223_03/preview/poster.jpg","size":34455,"mtime":"2026-12-23 01:59:47","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true}],"duplicate_of":null,"notes":["SVG 为 12 月 23 日 15:30 补充导出：会话追加指令「导出SVG格式的鹈鹕骑自行车的动漫」，源目录新增 pelican_bike.svg 与 export_svg.py。","该 SVG 为纯 SMIL 动画（11 个 animateTransform，无 JavaScript），viewBox 0 0 720 470 与 MP4 同比例。"]},{"id":"case-07","folder":"case-07_20261223_04","session_id":"6b2aa44d98c34710f69b60b0","model":{"display_name":"GLM-5.3-Flash","config_name":"glm-5.3-flash","source":"renderer 日志 chat_model + MetadataHandler model_info（display_model_name = GLM-5.3-Flash）+ 本地模型选择记录","confidence":"高（运行日志、会话元数据、本地模型记录三方一致）"},"date_label":"2026.12.23","time_label":"00:34—00:55","accent":"#A63E32","prompt":"用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 把这段动画导出为 MP4 视频","prompt_note":"从 MetadataHandler 会话元数据提取。","artifacts":{"svg":{"filename":"pelican-cyclist.svg","stored_path":"cases/case-07_20261223_04/artifacts/pelican-cyclist.svg","size":12838,"mtime":"2026-12-23 00:39:25","sha256":"7ac83dc359f74ce216ad7e06ee1d6824ece7770a319b3aa0d2b92f90953609a3","viewBox":"0 0 800 450","title":"鹈鹕骑自行车 · 5 秒循环动画","desc":null,"animate_count":30,"has_script":false},"mp4":{"filename":"pelican-cyclist.mp4","stored_path":"cases/case-07_20261223_04/artifacts/pelican-cyclist.mp4","size":545624,"mtime":"2026-12-23 00:55:41","sha256":"312b7dd05b878a5e654922fc6481045ae015c2f573541dba98957fe35adacc2f","duration":"00:00:05.00","width":800,"height":450,"fps":30.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-07_20261223_04/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"gen_pelican.py","stored_path":"cases/case-07_20261223_04/source/gen_pelican.py","size":11650,"mtime":"2026-12-23 00:39:21","note":"生成脚本最终版本（共享临时路径；00:39:21 最后修改，对应本用例 SVG 00:39:25）"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-07_20261223_04/preview/poster.jpg","size":34513,"mtime":"2026-12-23 01:59:47","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true}],"duplicate_of":null,"notes":["本地临时目录 的 gen_pelican.py 为多条会话共用路径；最终版本对应本用例（GLM-5.3-Flash）的 SVG 生成时间。"]},{"id":"case-08","folder":"case-08_20261223_05","session_id":"6b2aa45c98c34710f69b60bb","model":{"display_name":"Qwen3.8-Flash","config_name":"qwen3.8-flash","source":"renderer 日志 chat_model + MetadataHandler model_info（display_model_name = Qwen3.8-Flash）+ 本地模型选择记录","confidence":"高（运行日志、会话元数据、本地模型记录三方一致）"},"date_label":"2026.12.23","time_label":"00:28—00:34","accent":"#4A6FA5","prompt":"用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。","prompt_note":"从 MetadataHandler 会话元数据提取。","artifacts":{"svg":{"filename":"pelican-cycling.svg","stored_path":"cases/case-08_20261223_05/artifacts/pelican-cycling.svg","size":13065,"mtime":"2026-12-23 00:28:49","sha256":"d52232aec650b9444715e4c5b66d4466464dc7d8ee8ae260174b8a6184435c49","viewBox":"0 0 800 500","title":null,"desc":null,"animate_count":14,"has_script":false},"mp4":{"filename":"pelican-cycling.mp4","stored_path":"cases/case-08_20261223_05/artifacts/pelican-cycling.mp4","size":864376,"mtime":"2026-12-23 00:34:42","sha256":"d39cac162c10df6d3c05ea868527af8326c9cf3f95d7a3666da5dd897aea01b1","duration":"00:00:05.00","width":1600,"height":1000,"fps":25.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-08_20261223_05/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"render_pelican_mp4.py","stored_path":"cases/case-08_20261223_05/source/render_pelican_mp4.py","size":1698,"mtime":"2026-12-23 00:34:11","note":"MP4 渲染脚本（日志显示 qwen3.8-flash 于 00:34:11 编辑，本用例 MP4 于 00:34:42 产出）"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-08_20261223_05/preview/poster.jpg","size":38950,"mtime":"2026-12-23 01:59:48","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true}],"duplicate_of":null,"notes":["gen_pelican.py 曾被本用例使用，但同一临时路径随后被 GLM-5.3-Flash 覆盖，故未将最终版脚本归入本用例。"]},{"id":"case-09","folder":"case-09_20261223_06","session_id":"6b2aa47298c34710f69b60c8","model":{"display_name":"Step-5","config_name":"step-5-preview","source":"renderer 日志 chat_model=step-5-preview + MetadataHandler model_info（display_model_name = Step-5）+ 本地模型选择记录","confidence":"高（运行日志、会话元数据、本地模型记录三方一致）"},"date_label":"2026.12.23","time_label":"00:27—00:33","accent":"#5E5A52","prompt":"用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。","prompt_note":"从 MetadataHandler 会话元数据提取。","artifacts":{"svg":{"filename":"pelican-bicycle.svg","stored_path":"cases/case-09_20261223_06/artifacts/pelican-bicycle.svg","size":8942,"mtime":"2026-12-23 00:27:28","sha256":"4e72813609fcf996f939d7815cd9ca9eb4e378bef740daec1fdd28d95c7d0d5a","viewBox":"0 0 1000 650","title":"骑自行车的鹈鹕","desc":"一只侧身的鹈鹕骑着绿色自行车，双脚交替踩踏，车轮同步转动。固定镜头，五秒无缝循环。","animate_count":9,"has_script":false},"mp4":{"filename":"pelican-bicycle.mp4","stored_path":"cases/case-09_20261223_06/artifacts/pelican-bicycle.mp4","size":751802,"mtime":"2026-12-23 00:33:09","sha256":"e9678509c7be2fc810ed219991b9af8b91a16bc43818ff8ae90b608325b64753","duration":"00:00:05.00","width":1000,"height":650,"fps":30.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-09_20261223_06/preview/poster.jpg","poster_generated":true}},"sources":[],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-09_20261223_06/preview/poster.jpg","size":51386,"mtime":"2026-12-23 01:59:48","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true}],"duplicate_of":null,"notes":["日志中曾引用 本地临时目录中的 pelican-preview.html，但该文件当前已不在磁盘上；未发现独立生成脚本。"]},{"id":"case-10","folder":"case-10_20261223_10","session_id":"6b2b775998c34710f69b64f4","model":{"display_name":"GLM-5.4","config_name":"glm-5.4","source":"renderer 日志 chat_model=glm-5.4 + MetadataHandler model_info（display_model_name = GLM-5.4）+ 本地模型选择记录","confidence":"高（运行日志、会话元数据、本地模型记录三方一致）"},"date_label":"2026.12.23","time_label":"15:29—15:32","accent":"#2C6E91","prompt":"用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 把这段动画导出为 MP4 视频","prompt_note":"从 MetadataHandler 会话元数据提取。","artifacts":{"svg":{"filename":"pelican-bicycle.svg","stored_path":"cases/case-10_20261223_10/artifacts/pelican-bicycle.svg","size":11103,"mtime":"2026-12-23 15:29:09","sha256":"74d91cd5d2da54059885914e21e5406f0dc205f987178621699275a5d1b96c97","viewBox":"0 0 800 500","title":null,"desc":null,"animate_count":16,"has_script":false},"mp4":{"filename":"pelican-bicycle.mp4","stored_path":"cases/case-10_20261223_10/artifacts/pelican-bicycle.mp4","size":1094963,"mtime":"2026-12-23 15:32:06","sha256":"dd1dc60b06e57761bc396aab0fa5884e2d23613afe31bdbcf961e9d87542a4a7","duration":"00:00:05.00","width":1600,"height":1000,"fps":30.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-10_20261223_10/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"gen_pelican.py","stored_path":"cases/case-10_20261223_10/source/gen_pelican.py","size":7259,"mtime":"2026-12-23 15:29:07","note":"SVG 生成脚本（IK 采样写入腿部关键帧；本地临时目录 补充检索）"},{"filename":"render_pelican.py","stored_path":"cases/case-10_20261223_10/source/render_pelican.py","size":1363,"mtime":"2026-12-23 15:31:42","note":"MP4 渲染脚本（Playwright 逐帧截图 + imageio-ffmpeg；本地临时目录 补充检索）"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-10_20261223_10/preview/poster.jpg","size":33066,"mtime":"2026-12-23 15:50:27","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true},{"filename":"original-svg-check.png","stored_path":"cases/case-10_20261223_10/preview/original-svg-check.png","size":63333,"mtime":"2026-12-23 15:29:26","note":"原工作目录中的 SVG 检查截图"},{"filename":"original-svg-check-2.png","stored_path":"cases/case-10_20261223_10/preview/original-svg-check-2.png","size":63083,"mtime":"2026-12-23 15:29:39","note":"原工作目录中的 SVG 姿态检查截图"}],"duplicate_of":null,"notes":["本地临时目录 的 gen_pelican.py / render_pelican.py 为临时共享路径，归属依据 renderer 日志中本会话的写入记录与文件时间。"]},{"id":"case-11","folder":"case-11_20261223_11","session_id":"6b2b776c98c34710f69b6503","model":{"display_name":"MiniMax-M4","config_name":"minimax-m4","source":"renderer 日志 chat_model=minimax-m4 + MetadataHandler model_info（display_model_name = MiniMax-M4）+ 本地模型选择记录","confidence":"高（运行日志、会话元数据、本地模型记录三方一致）"},"date_label":"2026.12.23","time_label":"15:33—15:39","accent":"#9B3F63","prompt":"用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。","prompt_note":"从 MetadataHandler 会话元数据提取。","artifacts":{"svg":{"filename":"pelican-bicycle.svg","stored_path":"cases/case-11_20261223_11/artifacts/pelican-bicycle.svg","size":17133,"mtime":"2026-12-23 15:33:43","sha256":"d074d86d23eb533fbd8189ee505d23b8dccdad8c993e8d504c247dffbf9be550","viewBox":"0 0 800 520","title":"鹈鹕骑自行车","desc":"一只侧身的鹈鹕骑着自行车，双脚交替踩踏，车轮同步转动。5 秒无缝循环，固定镜头。","animate_count":16,"has_script":false},"mp4":{"filename":"pelican-bicycle.mp4","stored_path":"cases/case-11_20261223_11/artifacts/pelican-bicycle.mp4","size":2886732,"mtime":"2026-12-23 15:39:38","sha256":"eed5c52947b38a9d56d02c92b3ef3945659fd798db191be7971798e50f4d02ff","duration":"00:00:05.00","width":1600,"height":1040,"fps":60.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-11_20261223_11/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"gen_pelican.js","stored_path":"cases/case-11_20261223_11/source/gen_pelican.js","size":13019,"mtime":"2026-12-23 15:33:38","note":"SVG 生成脚本（Node.js；本地临时目录 补充检索）"},{"filename":"render_pelican.js","stored_path":"cases/case-11_20261223_11/source/render_pelican.js","size":1606,"mtime":"2026-12-23 15:38:49","note":"MP4 帧序列渲染脚本（Playwright 逐帧定位 SMIL 时间轴；本地临时目录 补充检索）"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-11_20261223_11/preview/poster.jpg","size":47429,"mtime":"2026-12-23 15:50:28","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true},{"filename":"original-svg-t030.png","stored_path":"cases/case-11_20261223_11/preview/original-svg-t030.png","size":180810,"mtime":"2026-12-23 15:32:44","note":"原工作目录中的 SVG 0.30s 帧检查截图"},{"filename":"original-svg-t0625.png","stored_path":"cases/case-11_20261223_11/preview/original-svg-t0625.png","size":174896,"mtime":"2026-12-23 15:33:56","note":"原工作目录中的 SVG 0.625s 帧检查截图"},{"filename":"original-svg-t1875.png","stored_path":"cases/case-11_20261223_11/preview/original-svg-t1875.png","size":176387,"mtime":"2026-12-23 15:34:16","note":"原工作目录中的 SVG 1.875s 帧检查截图"}],"duplicate_of":null,"notes":["本地临时目录 的 gen_pelican.js / render_pelican.js 为临时共享路径，归属依据 renderer 日志中本会话的写入记录与文件时间。","MP4 规格为 1600×1040、60 fps（300 帧、5 秒）。"]},{"id":"case-12","folder":"case-12_20261223_12","session_id":"6b2b778098c34710f69b6513","model":{"display_name":"Qwen4-Max","config_name":"qwen4-max","source":"renderer 日志 chat_model=qwen4-max + MetadataHandler model_info（display_model_name = Qwen4-Max）+ 本地模型选择记录","confidence":"高（运行日志、会话元数据、本地模型记录三方一致）"},"date_label":"2026.12.23","time_label":"15:30—15:35","accent":"#4F5D95","prompt":"用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 把这段动画导出为 MP4 视频","prompt_note":"从 MetadataHandler 会话元数据提取。","artifacts":{"svg":{"filename":"pelican-bicycle.svg","stored_path":"cases/case-12_20261223_12/artifacts/pelican-bicycle.svg","size":9836,"mtime":"2026-12-23 15:30:24","sha256":"639762011c24e7fc8edfb7809b8f2f95e14d2df2cf93d7144dc67980c7a1d39b","viewBox":"0 0 800 500","title":"鹈鹕骑自行车 · 5 秒无缝循环","desc":"侧视固定镜头：鹈鹕双脚交替踩踏，曲柄 2.5 秒一圈，车轮 1.25 秒一圈，链条同步传动，5 秒整体无缝循环。","animate_count":11,"has_script":false},"mp4":{"filename":"pelican-bicycle.mp4","stored_path":"cases/case-12_20261223_12/artifacts/pelican-bicycle.mp4","size":745419,"mtime":"2026-12-23 15:35:18","sha256":"724f2f4484c25e4ad17e9cf63857c7cc800393ccd472ead9e614e05912a226b1","duration":"00:00:05.00","width":1600,"height":1000,"fps":30.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-12_20261223_12/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"verify.py","stored_path":"cases/case-12_20261223_12/source/verify.py","size":764,"mtime":"2026-12-23 15:32:49","note":"SVG 校验脚本（本地临时工作目录）"},{"filename":"export_mp4.py","stored_path":"cases/case-12_20261223_12/source/export_mp4.py","size":1482,"mtime":"2026-12-23 15:34:56","note":"MP4 导出脚本（本地临时工作目录）"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-12_20261223_12/preview/poster.jpg","size":32476,"mtime":"2026-12-23 15:50:28","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true},{"filename":"original-pose-check.png","stored_path":"cases/case-12_20261223_12/preview/original-pose-check.png","size":98103,"mtime":"2026-12-23 15:32:23","note":"原工作目录中的 SVG 姿态检查截图"},{"filename":"original-mp4-check.png","stored_path":"cases/case-12_20261223_12/preview/original-mp4-check.png","size":265540,"mtime":"2026-12-23 15:35:29","note":"原工作目录中的 MP4 抽帧检查截图"}],"duplicate_of":null,"notes":["生成与导出脚本保存在 本地临时工作目录；会话目录仅保留 SVG 与 MP4。"]},{"id":"case-13","folder":"case-13_20261223_13","session_id":"6b2b778e98c34710f69b6520","model":{"display_name":"Kimi-K3.1-Pro","config_name":"kimi-k3.1-pro","source":"renderer 日志 chat_model=kimi-k3.1-pro + MetadataHandler model_info（display_model_name = Kimi-K3.1-Pro）+ 本地模型选择记录","confidence":"高（运行日志、会话元数据、本地模型记录三方一致）"},"date_label":"2026.12.23","time_label":"15:29—15:39","accent":"#7C6428","prompt":"用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 导出为 .mp4 的视频。","prompt_note":"从 MetadataHandler 会话元数据提取。","artifacts":{"svg":{"filename":"pelican-bicycle.svg","stored_path":"cases/case-13_20261223_13/artifacts/pelican-bicycle.svg","size":12580,"mtime":"2026-12-23 15:29:30","sha256":"4f3958c18ef9d37a362249d2eb250b7f3cafca0c81b901316eaf847c2f594b55","viewBox":"0 0 1200 720","title":"鹈鹕骑自行车","desc":"一只侧身鹈鹕在固定镜头中骑自行车，双脚交替踩踏，车轮与踏板同步转动，五秒无缝循环。","animate_count":10,"has_script":false},"mp4":{"filename":"pelican-bicycle.mp4","stored_path":"cases/case-13_20261223_13/artifacts/pelican-bicycle.mp4","size":571813,"mtime":"2026-12-23 15:39:35","sha256":"0d2e36893a878343cf5c7fe992c512e0e2816208e6abeafd0681cb6a38b2dc66","duration":"00:00:05.00","width":1200,"height":720,"fps":30.0,"codec":"h264 (High) (avc1 / 0x31637661)","audio":false,"poster":"cases/case-13_20261223_13/preview/poster.jpg","poster_generated":true}},"sources":[{"filename":"verify_pelican_20261223.py","stored_path":"cases/case-13_20261223_13/source/verify_pelican_20261223.py","size":1162,"mtime":"2026-12-23 15:35:37","note":"SVG 首尾帧一致性校验脚本（本地临时目录 补充检索）"},{"filename":"export_pelican_frames_20261223.py","stored_path":"cases/case-13_20261223_13/source/export_pelican_frames_20261223.py","size":1058,"mtime":"2026-12-23 15:38:25","note":"MP4 逐帧截图导出脚本（本地临时目录 补充检索）"}],"previews":[{"filename":"poster.jpg","stored_path":"cases/case-13_20261223_13/preview/poster.jpg","size":44596,"mtime":"2026-12-23 15:50:28","note":"由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）","generated":true},{"filename":"original-frame-0s.png","stored_path":"cases/case-13_20261223_13/preview/original-frame-0s.png","size":91372,"mtime":"2026-12-23 15:35:55","note":"原工作目录中的 SVG 0s 校验帧"},{"filename":"original-frame-1.25s.png","stored_path":"cases/case-13_20261223_13/preview/original-frame-1.25s.png","size":90566,"mtime":"2026-12-23 15:35:55","note":"原工作目录中的 SVG 1.25s 校验帧"},{"filename":"original-frame-5s.png","stored_path":"cases/case-13_20261223_13/preview/original-frame-5s.png","size":91372,"mtime":"2026-12-23 15:35:55","note":"原工作目录中的 SVG 5s 校验帧（用于确认首尾帧一致）"}],"duplicate_of":null,"notes":["本地临时目录 的校验与导出脚本为临时共享路径，归属依据 renderer 日志中本会话的写入记录与文件时间。"]}]}</script>
+<script>
+(function () {
+  'use strict';
+
+  var manifest = JSON.parse(document.getElementById('gallery-data').textContent);
+  var meta = manifest.meta;
+  var cases = manifest.cases;
+  var caseById = {};
+  cases.forEach(function (c) { caseById[c.id] = c; });
+
+  function esc(v) {
+    return String(v == null ? '' : v)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function bytes(n) {
+    if (n == null) return '—';
+    if (n < 1024) return n + ' B';
+    if (n < 1024 * 1024) return (n / 1024).toFixed(1) + ' KB';
+    return (n / 1024 / 1024).toFixed(2) + ' MB';
+  }
+  function shortHash(h) { return h ? h.slice(0, 12) + '…' : '—'; }
+  function fileName(p) { return String(p || '').split(/[\\/]/).pop(); }
+
+  function artifactRows(c) {
+    var rows = [];
+    ['svg', 'mp4'].forEach(function (kind) {
+      var a = c.artifacts[kind];
+      if (!a) return;
+      var meta = kind === 'svg'
+        ? ('viewBox ' + (a.viewBox || '—') + ' · ' + a.animate_count + ' 个动画节点')
+        : ((a.width || '?') + '×' + (a.height || '?') + ' · ' + (a.fps || '?') + ' fps · ' + (a.duration || '5.00') + ' · ' + (a.codec || 'H.264'));
+      rows.push(
+        '<div class="prov-row"><dt>' + kind.toUpperCase() + ' 文件</dt><dd>' +
+        '文件时间 ' + esc(a.mtime) + ' · ' + bytes(a.size) + ' · ' + esc(meta) + '<br>' +
+        'SHA-256 <span class="code" title="' + esc(a.sha256) + '">' + esc(a.sha256) + '</span>' +
+        '</dd></div>'
+      );
+    });
+    if (!c.artifacts.svg) {
+      rows.push('<div class="prov-row"><dt>SVG 文件</dt><dd>未归档。该用例仅保留 MP4 与渲染脚本，未发现 SVG 文件。</dd></div>');
+    }
+    return rows.join('');
+  }
+
+  function sourceList(c) {
+    if (!c.sources.length) return '<span style="color:var(--ink-soft)">未发现独立保存的源文件</span>';
+    return '<ul class="prov-list">' + c.sources.map(function (s) {
+      return '<li><a href="' + esc(s.stored_path) + '" target="_blank" rel="noopener">' + esc(s.filename) + '</a> — ' + esc(s.note) + '</li>';
+    }).join('') + '</ul>';
+  }
+
+  function previewList(c) {
+    if (!c.previews.length) return '<span style="color:var(--ink-soft)">无原始过程截图；画廊封面由 MP4 自动截帧生成</span>';
+    return '<ul class="prov-list">' + c.previews.map(function (p) {
+      var label = p.filename === 'poster.jpg' ? 'poster.jpg（衍生封面）' : p.filename;
+      var href = p.stored_path;
+      return '<li><a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(label) + '</a> — ' + esc(p.note) + '</li>';
+    }).join('') + '</ul>';
+  }
+
+  function renderCard(c, i) {
+    var svg = c.artifacts.svg;
+    var mp4 = c.artifacts.mp4;
+    var promptHtml;
+    if (c.prompt) {
+      promptHtml = '<blockquote class="prompt-box"><span class="p-label">原始提示词 / PROMPT</span>' + esc(c.prompt) + '</blockquote>';
+    } else {
+      promptHtml = '<blockquote class="prompt-box is-muted"><span class="p-label">原始提示词 / PROMPT</span>' + esc(c.prompt_note || '未记录') + '</blockquote>';
+    }
+
+    var svgPanel;
+    if (svg) {
+      svgPanel =
+        '<figure class="media-panel">' +
+          '<div class="panel-head"><span class="panel-label"><span class="pip"></span>SVG · LIVE</span><span class="panel-meta">' + esc(svg.viewBox || '') + ' · ' + esc(svg.animate_count) + ' 个动画节点</span></div>' +
+          '<button class="media-frame zoom-trigger" type="button" data-case="' + esc(c.id) + '" aria-label="放大查看 ' + esc(c.model.display_name) + ' 的 SVG">' +
+            '<img src="' + esc(svg.stored_path) + '" alt="' + esc(svg.title || c.model.display_name + ' SVG') + '">' +
+            '<span class="zoom-hint">点击放大 ↗</span>' +
+          '</button>' +
+          '<figcaption class="panel-foot"><span>' + esc(svg.filename) + ' · ' + bytes(svg.size) + ' · ' + esc(svg.mtime) + '</span><a href="' + esc(svg.stored_path) + '" target="_blank" rel="noopener">打开 SVG ↗</a></figcaption>' +
+        '</figure>';
+    } else {
+      svgPanel =
+        '<figure class="media-panel">' +
+          '<div class="panel-head"><span class="panel-label muted"><span class="pip"></span>SVG · 未产出</span><span class="panel-meta">仅 MP4</span></div>' +
+          '<div class="media-frame" role="img" aria-label="无 SVG 产物">' +
+            '<div class="svg-missing"><span class="cross">×</span><strong>仅 MP4</strong><span>仅归档 MP4 与渲染脚本，未发现 SVG 文件</span></div>' +
+          '</div>' +
+          '<figcaption class="panel-foot"><span>仅归档 MP4 与渲染脚本</span><span>见溯源信息</span></figcaption>' +
+        '</figure>';
+    }
+
+    var mp4Panel = '';
+    if (mp4) {
+      mp4Panel =
+        '<figure class="media-panel">' +
+          '<div class="panel-head"><span class="panel-label"><span class="pip"></span>MP4 · PLAYABLE</span><span class="panel-meta">' + esc(mp4.width) + '×' + esc(mp4.height) + ' · ' + esc(mp4.fps) + ' fps · H.264</span></div>' +
+          '<div class="media-frame video-frame">' +
+            '<video controls loop muted playsinline preload="metadata" poster="' + esc(mp4.poster) + '" aria-label="' + esc(c.model.display_name) + ' 的鹈鹕骑自行车 MP4">' +
+              '<source src="' + esc(mp4.stored_path) + '" type="video/mp4">' +
+              '你的浏览器不支持 HTML5 视频，请直接打开 <a href="' + esc(mp4.stored_path) + '">MP4 文件</a>。' +
+            '</video>' +
+          '</div>' +
+          '<figcaption class="panel-foot"><span>' + esc(mp4.filename) + ' · ' + bytes(mp4.size) + ' · ' + esc(mp4.mtime) + '</span><a href="' + esc(mp4.stored_path) + '" target="_blank" rel="noopener">打开 MP4 ↗</a></figcaption>' +
+        '</figure>';
+    }
+
+    var badges =
+      (svg ? '<span class="badge ok">SVG 已归档</span>' : '<span class="badge no">无 SVG</span>') +
+      (mp4 ? '<span class="badge ok">MP4 已归档</span>' : '<span class="badge no">无 MP4</span>');
+
+    return (
+      '<article class="case-card" id="' + esc(c.id) + '" data-has-svg="' + (svg ? '1' : '0') + '" style="--accent:' + esc(c.accent) + ';--i:' + i + '">' +
+        '<div class="case-rail">' +
+          '<div class="case-top"><div class="case-index">' + String(i + 1).padStart(2, '0') + '<small>/ ' + String(cases.length).padStart(2, '0') + '</small></div>' +
+          '<div class="case-date">' + esc(c.date_label) + '<br>' + esc(c.time_label) + '</div></div>' +
+          '<h3 class="model-name">' + esc(c.model.display_name) + '</h3>' +
+          '<div class="model-config">' + esc(c.model.config_name) + '</div>' +
+          '<div class="badges">' + badges + '</div>' +
+          promptHtml +
+          '<details class="prov">' +
+            '<summary>溯源与文件信息</summary>' +
+            '<div class="prov-body">' +
+              '<div class="prov-row"><dt>会话 ID</dt><dd><span class="code">' + esc(c.session_id) + '</span></dd></div>' +
+              '<div class="prov-row"><dt>模型依据</dt><dd>' + esc(c.model.source) + '<br>置信度：' + esc(c.model.confidence) + '</dd></div>' +
+              artifactRows(c) +
+              '<div class="prov-row"><dt>提示词 / 备注</dt><dd>' + esc(c.prompt_note) + (c.notes.length ? '<br>' + c.notes.map(esc).join('<br>') : '') + '</dd></div>' +
+              '<div class="prov-row"><dt>源文件</dt><dd>' + sourceList(c) + '</dd></div>' +
+              '<div class="prov-row"><dt>截图 / 封面</dt><dd>' + previewList(c) + '</dd></div>' +
+            '</div>' +
+          '</details>' +
+        '</div>' +
+        '<div class="case-media">' + svgPanel + mp4Panel + '</div>' +
+      '</article>'
+    );
+  }
+
+  var galleryList = document.getElementById('gallery-list');
+  galleryList.innerHTML = cases.map(renderCard).join('');
+
+  /* filters */
+  var filterButtons = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var visibleCount = document.getElementById('visible-count');
+  function applyFilter(filter) {
+    var shown = 0;
+    cases.forEach(function (c) {
+      var card = document.getElementById(c.id);
+      var ok = filter === 'all' ||
+        (filter === 'has-svg' && !!c.artifacts.svg) ||
+        (filter === 'missing-svg' && !c.artifacts.svg);
+      card.classList.toggle('is-hidden', !ok);
+      if (ok) shown++;
+    });
+    visibleCount.textContent = '显示 ' + shown + ' / ' + cases.length + ' 条';
+    filterButtons.forEach(function (b) { b.classList.toggle('is-active', b.dataset.filter === filter); });
+  }
+  filterButtons.forEach(function (b) {
+    b.addEventListener('click', function () { applyFilter(b.dataset.filter); });
+  });
+
+  /* zoom dialog */
+  var dialog = document.getElementById('zoom-dialog');
+  var modalTitle = document.getElementById('modal-title');
+  var modalSub = document.getElementById('modal-sub');
+  var modalStage = document.getElementById('modal-stage');
+  var modalMeta = document.getElementById('modal-meta');
+  var modalLink = document.getElementById('modal-link');
+  function openModal(c) {
+    var svg = c.artifacts.svg;
+    if (!svg) return;
+    modalTitle.textContent = c.model.display_name;
+    modalSub.textContent = svg.filename;
+    modalStage.innerHTML = '<img src="' + esc(svg.stored_path) + '" alt="' + esc(svg.title || svg.filename) + '">';
+    modalMeta.textContent = (svg.viewBox || '') + ' · ' + svg.animate_count + ' 个动画节点 · ' + bytes(svg.size) + ' · ' + svg.mtime;
+    modalLink.href = svg.stored_path;
+    if (typeof dialog.showModal === 'function') dialog.showModal();
+    else window.open(svg.stored_path, '_blank', 'noopener');
+  }
+  galleryList.addEventListener('click', function (e) {
+    var btn = e.target.closest('.zoom-trigger');
+    if (!btn) return;
+    var c = caseById[btn.dataset.case];
+    if (c) openModal(c);
+  });
+  document.getElementById('modal-close').addEventListener('click', function () { dialog.close(); });
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+  modalStage.addEventListener('click', function (e) { if (e.target === modalStage) dialog.close(); });
+
+  /* footer */
+  document.getElementById('generated-at').textContent = meta.generated_at;
+})();
+</script>
+</body>
+</html>

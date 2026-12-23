@@ -1,0 +1,89 @@
+{
+  "id": "case-12",
+  "folder": "case-12_20261223_12",
+  "session_id": "6b2b778098c34710f69b6513",
+  "model": {
+    "display_name": "Qwen4-Max",
+    "config_name": "qwen4-max",
+    "source": "renderer 日志 chat_model=qwen4-max + MetadataHandler model_info（display_model_name = Qwen4-Max）+ 本地模型选择记录",
+    "confidence": "高（运行日志、会话元数据、本地模型记录三方一致）"
+  },
+  "date_label": "2026.12.23",
+  "time_label": "15:30—15:35",
+  "accent": "#4F5D95",
+  "prompt": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。 → 把这段动画导出为 MP4 视频",
+  "prompt_note": "从 MetadataHandler 会话元数据提取。",
+  "artifacts": {
+    "svg": {
+      "filename": "pelican-bicycle.svg",
+      "stored_path": "cases/case-12_20261223_12/artifacts/pelican-bicycle.svg",
+      "size": 9836,
+      "mtime": "2026-12-23 15:30:24",
+      "sha256": "639762011c24e7fc8edfb7809b8f2f95e14d2df2cf93d7144dc67980c7a1d39b",
+      "viewBox": "0 0 800 500",
+      "title": "鹈鹕骑自行车 · 5 秒无缝循环",
+      "desc": "侧视固定镜头：鹈鹕双脚交替踩踏，曲柄 2.5 秒一圈，车轮 1.25 秒一圈，链条同步传动，5 秒整体无缝循环。",
+      "animate_count": 11,
+      "has_script": false
+    },
+    "mp4": {
+      "filename": "pelican-bicycle.mp4",
+      "stored_path": "cases/case-12_20261223_12/artifacts/pelican-bicycle.mp4",
+      "size": 745419,
+      "mtime": "2026-12-23 15:35:18",
+      "sha256": "724f2f4484c25e4ad17e9cf63857c7cc800393ccd472ead9e614e05912a226b1",
+      "duration": "00:00:05.00",
+      "width": 1600,
+      "height": 1000,
+      "fps": 30.0,
+      "codec": "h264 (High) (avc1 / 0x31637661)",
+      "audio": false,
+      "poster": "cases/case-12_20261223_12/preview/poster.jpg",
+      "poster_generated": true
+    }
+  },
+  "sources": [
+    {
+      "filename": "verify.py",
+      "stored_path": "cases/case-12_20261223_12/source/verify.py",
+      "size": 764,
+      "mtime": "2026-12-23 15:32:49",
+      "note": "SVG 校验脚本（本地临时工作目录）"
+    },
+    {
+      "filename": "export_mp4.py",
+      "stored_path": "cases/case-12_20261223_12/source/export_mp4.py",
+      "size": 1482,
+      "mtime": "2026-12-23 15:34:56",
+      "note": "MP4 导出脚本（本地临时工作目录）"
+    }
+  ],
+  "previews": [
+    {
+      "filename": "poster.jpg",
+      "stored_path": "cases/case-12_20261223_12/preview/poster.jpg",
+      "size": 32476,
+      "mtime": "2026-12-23 15:50:28",
+      "note": "由本用例 MP4 第 0.8 秒自动生成的画廊封面（衍生文件，非原始产物）",
+      "generated": true
+    },
+    {
+      "filename": "original-pose-check.png",
+      "stored_path": "cases/case-12_20261223_12/preview/original-pose-check.png",
+      "size": 98103,
+      "mtime": "2026-12-23 15:32:23",
+      "note": "原工作目录中的 SVG 姿态检查截图"
+    },
+    {
+      "filename": "original-mp4-check.png",
+      "stored_path": "cases/case-12_20261223_12/preview/original-mp4-check.png",
+      "size": 265540,
+      "mtime": "2026-12-23 15:35:29",
+      "note": "原工作目录中的 MP4 抽帧检查截图"
+    }
+  ],
+  "duplicate_of": null,
+  "notes": [
+    "生成与导出脚本保存在 本地临时工作目录；会话目录仅保留 SVG 与 MP4。"
+  ]
+}
